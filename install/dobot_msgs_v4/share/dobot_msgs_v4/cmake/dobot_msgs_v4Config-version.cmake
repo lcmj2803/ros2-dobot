@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/ament_cmake_core/dobot_msgs_v4Config-version.cmake

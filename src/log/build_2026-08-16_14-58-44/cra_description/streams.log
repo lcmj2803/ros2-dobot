@@ -1,0 +1,185 @@
+[0.014s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cra_description -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/cra_description
+[0.167s] -- The C compiler identification is GNU 11.4.0
+[0.262s] -- The CXX compiler identification is GNU 11.4.0
+[0.274s] -- Detecting C compiler ABI info
+[0.357s] -- Detecting C compiler ABI info - done
+[0.365s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.365s] -- Detecting C compile features
+[0.365s] -- Detecting C compile features - done
+[0.368s] -- Detecting CXX compiler ABI info
+[0.465s] -- Detecting CXX compiler ABI info - done
+[0.472s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.472s] -- Detecting CXX compile features
+[0.472s] -- Detecting CXX compile features - done
+[0.474s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.282s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.456s] -- Configuring done
+[1.459s] -- Generating done
+[1.460s] -- Build files have been written to: /home/lcmj2803/dobot_ws/src/build/cra_description
+[1.465s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cra_description -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/cra_description
+[1.466s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/cra_description -- -j16 -l16
+[1.511s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/cra_description -- -j16 -l16
+[1.550s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/cra_description
+[1.558s] -- Install configuration: ""
+[1.558s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/ament_index/resource_index/package_run_dependencies/cra_description
+[1.558s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/ament_index/resource_index/parent_prefix_path/cra_description
+[1.558s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/environment/ament_prefix_path.sh
+[1.558s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/environment/ament_prefix_path.dsv
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/environment/path.sh
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/environment/path.dsv
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/local_setup.bash
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/local_setup.sh
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/local_setup.zsh
+[1.559s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/local_setup.dsv
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/package.dsv
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/ament_index/resource_index/packages/cra_description
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/cmake/cra_descriptionConfig.cmake
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/cmake/cra_descriptionConfig-version.cmake
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/package.xml
+[1.560s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf
+[1.561s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/nova2s_robot.xacro
+[1.561s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/me6_robot.xacro
+[1.561s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr3af_robot.xacro
+[1.562s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr12_robot.xacro
+[1.562s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/nova2_robot.xacro
+[1.563s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr16_robot.xacro
+[1.563s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr30h_robot.xacro
+[1.563s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr3_robot.xacro
+[1.564s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr7_robot.xacro
+[1.564s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr20_robot.xacro
+[1.564s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr10af_robot.xacro
+[1.564s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr20af_robot.xacro
+[1.565s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr10_robot.xacro
+[1.565s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr5af_robot.xacro
+[1.565s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/cr5_robot.xacro
+[1.566s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/urdf/nova5_robot.xacro
+[1.566s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes
+[1.566s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5
+[1.566s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link3.STL
+[1.568s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link5.STL
+[1.572s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link1.STL
+[1.574s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link6.STL
+[1.577s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link2.STL
+[1.578s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/Link4.STL
+[1.581s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova5/base_link.STL
+[1.582s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h
+[1.583s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link3.STL
+[1.583s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link5.STL
+[1.585s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link1.STL
+[1.586s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link6.STL
+[1.588s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link2.STL
+[1.589s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/Link4.STL
+[1.590s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr30h/base_link.STL
+[1.593s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12
+[1.593s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J5.STL
+[1.594s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J3.STL
+[1.595s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J2.STL
+[1.597s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J1.STL
+[1.598s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J4.STL
+[1.599s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/J6.STL
+[1.600s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr12/base_link0.STL
+[1.604s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6
+[1.604s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link3.STL
+[1.609s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link5.STL
+[1.613s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link1.STL
+[1.616s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link6.STL
+[1.621s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link2.STL
+[1.626s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/Link4.STL
+[1.629s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/me6/base_link.STL
+[1.645s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2
+[1.645s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link3.STL
+[1.647s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link5.STL
+[1.649s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link1.STL
+[1.650s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link6.STL
+[1.651s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link2.STL
+[1.653s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/Link4.STL
+[1.655s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2/base_link.STL
+[1.656s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af
+[1.656s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J5.STL
+[1.664s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J3.STL
+[1.665s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J2.STL
+[1.665s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J1.STL
+[1.665s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J4.STL
+[1.665s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/base_link.STL
+[1.667s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10af/J6.STL
+[1.668s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3
+[1.669s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J5.STL
+[1.671s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J3.STL
+[1.673s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J2.STL
+[1.674s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J1.STL
+[1.674s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J4.STL
+[1.675s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/base_link.STL
+[1.676s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3/J6.STL
+[1.678s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af
+[1.678s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J5.STL
+[1.680s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J3.STL
+[1.681s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J2.STL
+[1.683s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J1.STL
+[1.684s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J4.STL
+[1.686s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/base_link.STL
+[1.687s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5af/J6.STL
+[1.688s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7
+[1.688s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J5.STL
+[1.691s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J3.STL
+[1.693s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J2.STL
+[1.695s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J1.STL
+[1.698s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J4.STL
+[1.699s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/J6.STL
+[1.700s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr7/base_link0.STL
+[1.701s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20
+[1.701s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link3.STL
+[1.704s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link5.STL
+[1.705s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link1.STL
+[1.707s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link6.STL
+[1.709s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link2.STL
+[1.713s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/Link4.STL
+[1.715s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20/base_link.STL
+[1.722s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s
+[1.722s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link3.STL
+[1.723s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link5.STL
+[1.725s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link1.STL
+[1.727s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link6.STL
+[1.729s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link2.STL
+[1.730s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/Link4.STL
+[1.731s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/nova2s/base_link.STL
+[1.732s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10
+[1.733s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link3.STL
+[1.734s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link5.STL
+[1.735s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link1.STL
+[1.736s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link6.STL
+[1.738s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link2.STL
+[1.740s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/Link4.STL
+[1.741s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr10/base_link.STL
+[1.745s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5
+[1.745s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J5.STL
+[1.747s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J3.STL
+[1.748s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J2.STL
+[1.749s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J1.STL
+[1.750s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J4.STL
+[1.752s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/base_link.STL
+[1.753s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr5/J6.STL
+[1.754s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16
+[1.754s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link3.STL
+[1.756s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link5.STL
+[1.758s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link1.STL
+[1.758s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link6.STL
+[1.760s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link2.STL
+[1.762s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/Link4.STL
+[1.763s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr16/base_link.STL
+[1.767s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af
+[1.767s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J5.STL
+[1.768s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J3.STL
+[1.771s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J2.STL
+[1.772s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J1.STL
+[1.773s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J4.STL
+[1.775s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/base_link.STL
+[1.775s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr3af/J6.STL
+[1.776s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af
+[1.777s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J5.STL
+[1.778s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J3.STL
+[1.780s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J2.STL
+[1.783s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J1.STL
+[1.785s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J4.STL
+[1.786s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/base_link.STL
+[1.789s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cra_description/share/cra_description/meshes/cr20af/J6.STL
+[1.794s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/cra_description

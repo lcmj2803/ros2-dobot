@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_typesupport_introspection_c/dobot_msgs_v4/srv/detail/get_start_pose__rosidl_typesupport_introspection_c.h

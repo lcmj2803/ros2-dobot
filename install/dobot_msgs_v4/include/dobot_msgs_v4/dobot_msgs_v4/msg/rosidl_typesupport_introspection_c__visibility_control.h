@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_typesupport_introspection_c/dobot_msgs_v4/msg/rosidl_typesupport_introspection_c__visibility_control.h

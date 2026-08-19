@@ -1,0 +1,177 @@
+[0.028s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_rviz -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/dobot_rviz
+[0.171s] -- The C compiler identification is GNU 11.4.0
+[0.318s] -- The CXX compiler identification is GNU 11.4.0
+[0.337s] -- Detecting C compiler ABI info
+[0.513s] -- Detecting C compiler ABI info - done
+[0.533s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.533s] -- Detecting C compile features
+[0.534s] -- Detecting C compile features - done
+[0.542s] -- Detecting CXX compiler ABI info
+[0.747s] -- Detecting CXX compiler ABI info - done
+[0.767s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.767s] -- Detecting CXX compile features
+[0.768s] -- Detecting CXX compile features - done
+[0.779s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.800s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.975s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.136s] -- Found ament_lint_auto: 0.12.0 (/usr/share/ament_lint_auto/cmake)
+[3.524s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.531s] -- Added test 'lint_cmake' to check CMake code style
+[3.535s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[3.560s] -- Added test 'xmllint' to check XML markup files
+[3.566s] -- Configuring done
+[3.574s] -- Generating done
+[3.577s] -- Build files have been written to: /home/lcmj2803/dobot_ws/build/dobot_rviz
+[3.587s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_rviz -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/dobot_rviz
+[3.591s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_rviz -- -j16 -l16
+[3.690s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_rviz -- -j16 -l16
+[3.773s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_rviz
+[3.791s] -- Install configuration: ""
+[3.792s] -- Execute custom install script
+[3.793s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/launch/dobot_rviz.launch.py
+[3.817s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr10_robot.urdf
+[3.841s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr10af_robot.urdf
+[3.864s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr12_robot.urdf
+[3.887s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr16_robot.urdf
+[3.909s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr20_robot.urdf
+[3.932s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr20af_urdf.urdf
+[3.956s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr30h_robot.urdf
+[3.978s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr3_robot.urdf
+[4.001s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr3af_urdf.urdf
+[4.025s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr5_robot.urdf
+[4.048s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr5af_urdf.urdf
+[4.072s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr7_robot.urdf
+[4.095s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/me6_robot.urdf
+[4.118s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova2_robot.urdf
+[4.141s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova2s_robot.urdf
+[4.164s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova5_robot.urdf
+[4.188s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/rviz/urdf.rviz
+[4.214s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link1.STL
+[4.237s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link2.STL
+[4.261s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link3.STL
+[4.284s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link4.STL
+[4.307s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link5.STL
+[4.330s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link6.STL
+[4.354s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/base_link.STL
+[4.377s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J1.STL
+[4.401s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J2.STL
+[4.424s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J3.STL
+[4.447s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J4.STL
+[4.470s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J5.STL
+[4.494s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J6.STL
+[4.516s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/base_link.STL
+[4.540s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J1.STL
+[4.563s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J2.STL
+[4.586s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J3.STL
+[4.609s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J4.STL
+[4.632s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J5.STL
+[4.655s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J6.STL
+[4.679s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/base_link0.STL
+[4.702s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link1.STL
+[4.725s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link2.STL
+[4.748s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link3.STL
+[4.771s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link4.STL
+[4.794s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link5.STL
+[4.817s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link6.STL
+[4.841s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/base_link.STL
+[4.864s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link1.STL
+[4.888s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link2.STL
+[4.911s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link3.STL
+[4.934s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link4.STL
+[4.957s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link5.STL
+[4.980s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link6.STL
+[5.003s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/base_link.STL
+[5.026s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J1.STL
+[5.049s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J2.STL
+[5.072s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J3.STL
+[5.096s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J4.STL
+[5.119s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J5.STL
+[5.142s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J6.STL
+[5.165s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/base_link.STL
+[5.188s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J1.STL
+[5.211s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J2.STL
+[5.234s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J3.STL
+[5.258s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J4.STL
+[5.281s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J5.STL
+[5.304s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J6.STL
+[5.326s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/base_link.STL
+[5.349s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link1.STL
+[5.373s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link2.STL
+[5.396s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link3.STL
+[5.419s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link4.STL
+[5.442s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link5.STL
+[5.466s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link6.STL
+[5.489s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/base_link.STL
+[5.512s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J1.STL
+[5.535s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J2.STL
+[5.558s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J3.STL
+[5.581s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J4.STL
+[5.604s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J5.STL
+[5.628s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J6.STL
+[5.651s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/base_link.STL
+[5.674s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J1.STL
+[5.698s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J2.STL
+[5.721s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J3.STL
+[5.743s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J4.STL
+[5.766s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J5.STL
+[5.789s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J6.STL
+[5.812s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/base_link.STL
+[5.834s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J1.STL
+[5.857s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J2.STL
+[5.883s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J3.STL
+[5.905s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J4.STL
+[5.928s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J5.STL
+[5.951s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J6.STL
+[5.973s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/base_link.STL
+[5.995s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J1.STL
+[6.016s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J2.STL
+[6.038s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J3.STL
+[6.060s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J4.STL
+[6.082s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J5.STL
+[6.104s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J6.STL
+[6.126s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/base_link0.STL
+[6.147s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link1.STL
+[6.168s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link2.STL
+[6.189s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link3.STL
+[6.211s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link4.STL
+[6.231s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link5.STL
+[6.252s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link6.STL
+[6.273s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/base_link.STL
+[6.294s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link1.STL
+[6.316s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link2.STL
+[6.336s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link3.STL
+[6.358s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link4.STL
+[6.379s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link5.STL
+[6.399s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link6.STL
+[6.419s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/base_link.STL
+[6.440s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link1.STL
+[6.460s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link2.STL
+[6.480s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link3.STL
+[6.500s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link4.STL
+[6.521s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link5.STL
+[6.541s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link6.STL
+[6.561s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/base_link.STL
+[6.582s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link1.STL
+[6.602s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link2.STL
+[6.620s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link3.STL
+[6.639s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link4.STL
+[6.658s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link5.STL
+[6.677s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link6.STL
+[6.696s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/base_link.STL
+[6.715s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/lib/dobot_rviz/joint_state_relay.py
+[6.733s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/package_run_dependencies/dobot_rviz
+[6.752s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/parent_prefix_path/dobot_rviz
+[6.770s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.sh
+[6.789s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.dsv
+[6.808s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/path.sh
+[6.826s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/path.dsv
+[6.844s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.bash
+[6.862s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.sh
+[6.881s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.zsh
+[6.899s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.dsv
+[6.915s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/package.dsv
+[6.933s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/packages/dobot_rviz
+[6.949s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig.cmake
+[6.967s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig-version.cmake
+[6.985s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/package.xml
+[7.006s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lcmj2803/dobot_ws/install/servo_action:/home/lcmj2803/dobot_ws/install/dobot_moveit:/home/lcmj2803/dobot_ws/install/dobot_demo:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_rviz

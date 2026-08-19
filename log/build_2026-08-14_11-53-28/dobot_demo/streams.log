@@ -1,0 +1,14 @@
+[2.041s] Invoking command in '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_demo': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4 LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/build/dobot_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages:/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/dobot_demo build --build-base /home/lcmj2803/dobot_ws/build/dobot_demo/build install --record /home/lcmj2803/dobot_ws/build/dobot_demo/install.log --single-version-externally-managed install_data
+[2.426s] running egg_info
+[2.433s] writing manifest file '../../../build/dobot_demo/dobot_demo.egg-info/SOURCES.txt'
+[2.433s] running build
+[2.433s] running build_py
+[2.433s] running install
+[2.434s] running install_lib
+[2.436s] running install_data
+[2.436s] running install_egg_info
+[2.439s] removing '/home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo-0.0.0-py3.10.egg-info' (and everything under it)
+[2.439s] Copying ../../../build/dobot_demo/dobot_demo.egg-info to /home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo-0.0.0-py3.10.egg-info
+[2.440s] running install_scripts
+[2.465s] writing list of installed files to '/home/lcmj2803/dobot_ws/build/dobot_demo/install.log'
+[2.529s] Invoked command in '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_demo' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4 LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/build/dobot_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages:/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/dobot_demo build --build-base /home/lcmj2803/dobot_ws/build/dobot_demo/build install --record /home/lcmj2803/dobot_ws/build/dobot_demo/install.log --single-version-externally-managed install_data

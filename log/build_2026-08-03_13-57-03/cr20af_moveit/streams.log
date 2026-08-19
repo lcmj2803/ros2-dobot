@@ -1,0 +1,73 @@
+[0.085s] Invoking command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cr20af_moveit -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/cr20af_moveit
+[0.219s] -- The C compiler identification is GNU 11.4.0
+[0.377s] -- The CXX compiler identification is GNU 11.4.0
+[0.390s] -- Detecting C compiler ABI info
+[0.563s] -- Detecting C compiler ABI info - done
+[0.578s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.579s] -- Detecting C compile features
+[0.579s] -- Detecting C compile features - done
+[0.585s] -- Detecting CXX compiler ABI info
+[0.828s] -- Detecting CXX compiler ABI info - done
+[0.844s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.845s] -- Detecting CXX compile features
+[0.852s] -- Detecting CXX compile features - done
+[0.852s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.706s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.905s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.127s] -- Configuring done
+[3.132s] -- Generating done
+[3.138s] -- Build files have been written to: /home/lcmj2803/dobot_ws/build/cr20af_moveit
+[3.162s] Invoked command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cr20af_moveit -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/cr20af_moveit
+[3.163s] Invoking command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cr20af_moveit -- -j16 -l16
+[3.294s] Invoked command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cr20af_moveit -- -j16 -l16
+[3.344s] Invoking command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cr20af_moveit
+[3.361s] -- Install configuration: ""
+[3.361s] -- Execute custom install script
+[3.364s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/ament_index/resource_index/package_run_dependencies/cr20af_moveit
+[3.381s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/ament_index/resource_index/parent_prefix_path/cr20af_moveit
+[3.401s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/environment/ament_prefix_path.sh
+[3.416s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/environment/ament_prefix_path.dsv
+[3.438s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/environment/path.sh
+[3.455s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/environment/path.dsv
+[3.471s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/local_setup.bash
+[3.491s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/local_setup.sh
+[3.511s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/local_setup.zsh
+[3.535s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/local_setup.dsv
+[3.555s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/package.dsv
+[3.578s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/ament_index/resource_index/packages/cr20af_moveit
+[3.605s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/cmake/cr20af_moveitConfig.cmake
+[3.617s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/cmake/cr20af_moveitConfig-version.cmake
+[3.637s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/package.xml
+[3.660s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/demo.launch.cpython-310.pyc
+[3.682s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/dobot_moveit.launch.cpython-310.pyc
+[3.707s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/move_group.launch.cpython-310.pyc
+[3.727s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/moveit_gazebo.launch.cpython-310.pyc
+[3.746s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/moveit_rviz.launch.cpython-310.pyc
+[3.761s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/rsp.launch.cpython-310.pyc
+[3.781s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/setup_assistant.launch.cpython-310.pyc
+[3.802s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/spawn_controllers.launch.cpython-310.pyc
+[3.823s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/static_virtual_joint_tfs.launch.cpython-310.pyc
+[3.856s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/__pycache__/warehouse_db.launch.cpython-310.pyc
+[3.872s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/demo.launch.py
+[3.893s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/dobot_moveit.launch.py
+[3.911s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/move_group.launch.py
+[3.933s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/moveit_gazebo.launch.py
+[3.953s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/moveit_rviz.launch.py
+[3.982s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/rsp.launch.py
+[3.994s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/setup_assistant.launch.py
+[4.013s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/spawn_controllers.launch.py
+[4.034s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/static_virtual_joint_tfs.launch.py
+[4.051s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/launch/warehouse_db.launch.py
+[4.072s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/cr20af_robot.ros2_control.xacro
+[4.088s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/cr20af_robot.srdf
+[4.109s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/cr20af_robot.urdf.xacro
+[4.129s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/initial_positions.yaml
+[4.149s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/joint_limits.yaml
+[4.171s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/kinematics.yaml
+[4.194s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/moveit.rviz
+[4.219s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/moveit_controllers.yaml
+[4.260s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/ompl_planning.yaml
+[4.267s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/pilz_cartesian_limits.yaml
+[4.268s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/config/ros2_controllers.yaml
+[4.284s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr20af_moveit/share/cr20af_moveit/.setup_assistant
+[4.392s] Invoked command in '/home/lcmj2803/dobot_ws/build/cr20af_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cr20af_moveit

@@ -1,0 +1,25 @@
+[0.086s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_gazebo': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_gazebo -- -j16 -l16
+[0.196s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_gazebo -- -j16 -l16
+[0.265s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_gazebo': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_gazebo
+[0.278s] -- Install configuration: ""
+[0.278s] -- Execute custom install script
+[0.283s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/launch/dobot_gazebo.launch.py
+[0.283s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/launch/gazebo_moveit.launch.py
+[0.284s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/worlds/cr.world
+[0.284s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/config/moveitcpp.rviz
+[0.284s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/ament_index/resource_index/package_run_dependencies/dobot_gazebo
+[0.287s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/ament_index/resource_index/parent_prefix_path/dobot_gazebo
+[0.287s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/environment/ament_prefix_path.sh
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/environment/ament_prefix_path.dsv
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/environment/path.sh
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/environment/path.dsv
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/local_setup.bash
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/local_setup.sh
+[0.289s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/local_setup.zsh
+[0.291s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/local_setup.dsv
+[0.291s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/package.dsv
+[0.324s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/ament_index/resource_index/packages/dobot_gazebo
+[0.328s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/cmake/dobot_gazeboConfig.cmake
+[0.329s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/cmake/dobot_gazeboConfig-version.cmake
+[0.334s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_gazebo/share/dobot_gazebo/package.xml
+[0.381s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/cra_description:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_gazebo

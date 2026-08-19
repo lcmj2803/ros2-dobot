@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_typesupport_introspection_c/dobot_msgs_v4/msg/detail/robot_status__rosidl_typesupport_introspection_c.h

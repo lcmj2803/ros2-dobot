@@ -1,0 +1,2 @@
+source;share/cr10af_moveit/environment/ament_prefix_path.sh
+source;share/cr10af_moveit/environment/path.sh

@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_typesupport_fastrtps_c/dobot_msgs_v4/srv/detail/get_in_bits__rosidl_typesupport_fastrtps_c.h

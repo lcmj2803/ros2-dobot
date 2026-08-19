@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_generator_py/dobot_msgs_v4/srv/_check_odd_mov_l_s.c

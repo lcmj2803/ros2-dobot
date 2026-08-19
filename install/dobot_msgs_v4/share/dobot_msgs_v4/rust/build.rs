@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_generator_rs/dobot_msgs_v4/rust/build.rs

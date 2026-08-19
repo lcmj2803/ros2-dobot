@@ -1,0 +1,18 @@
+[2.272s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4 LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/build/dobot_moveit/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lcmj2803/dobot_ws/install/dobot_moveit/lib/python3.10/site-packages:/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/lcmj2803/dobot_ws/build/dobot_moveit/build --no-deps symlink_data
+[2.743s] running develop
+[3.095s] running egg_info
+[3.096s] creating dobot_moveit.egg-info
+[3.098s] writing manifest file 'dobot_moveit.egg-info/SOURCES.txt'
+[3.101s] writing manifest file 'dobot_moveit.egg-info/SOURCES.txt'
+[3.148s] running build_ext
+[3.150s] running symlink_data
+[3.150s] creating /home/lcmj2803/dobot_ws/install/dobot_moveit/share/ament_index
+[3.150s] creating /home/lcmj2803/dobot_ws/install/dobot_moveit/share/ament_index/resource_index
+[3.150s] creating /home/lcmj2803/dobot_ws/install/dobot_moveit/share/ament_index/resource_index/packages
+[3.151s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/resource/dobot_moveit -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/ament_index/resource_index/packages
+[3.151s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/package.xml -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit
+[3.151s] creating /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+[3.151s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/launch/dobot_joint.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+[3.151s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/launch/dobot_moveit.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+[3.151s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/launch/moveit_demo.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+[3.152s] symbolically linking /home/lcmj2803/dobot_ws/build/dobot_moveit/launch/moveit_gazebo.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch

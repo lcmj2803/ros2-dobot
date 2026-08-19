@@ -1,0 +1,28 @@
+[1.950s] Invoking command in '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_demo': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4 LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/src/build/dobot_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages:/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/dobot_demo build --build-base /home/lcmj2803/dobot_ws/src/build/dobot_demo/build install --record /home/lcmj2803/dobot_ws/src/build/dobot_demo/install.log --single-version-externally-managed install_data
+[2.356s] running egg_info
+[2.357s] creating ../../build/dobot_demo/dobot_demo.egg-info
+[2.360s] writing manifest file '../../build/dobot_demo/dobot_demo.egg-info/SOURCES.txt'
+[2.363s] writing manifest file '../../build/dobot_demo/dobot_demo.egg-info/SOURCES.txt'
+[2.363s] running build
+[2.363s] running build_py
+[2.363s] creating /home/lcmj2803/dobot_ws/src/build/dobot_demo/build
+[2.363s] creating /home/lcmj2803/dobot_ws/src/build/dobot_demo/build/lib
+[2.363s] creating /home/lcmj2803/dobot_ws/src/build/dobot_demo/build/lib/dobot_demo
+[2.363s] copying dobot_demo/demo.py -> /home/lcmj2803/dobot_ws/src/build/dobot_demo/build/lib/dobot_demo
+[2.363s] copying dobot_demo/__init__.py -> /home/lcmj2803/dobot_ws/src/build/dobot_demo/build/lib/dobot_demo
+[2.364s] running install
+[2.365s] running install_lib
+[2.366s] creating /home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages/dobot_demo
+[2.366s] byte-compiling /home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages/dobot_demo/demo.py to demo.cpython-310.pyc
+[2.368s] byte-compiling /home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages/dobot_demo/__init__.py to __init__.cpython-310.pyc
+[2.368s] running install_data
+[2.368s] creating /home/lcmj2803/dobot_ws/src/install/dobot_demo/share/ament_index
+[2.369s] creating /home/lcmj2803/dobot_ws/src/install/dobot_demo/share/ament_index/resource_index
+[2.369s] creating /home/lcmj2803/dobot_ws/src/install/dobot_demo/share/ament_index/resource_index/packages
+[2.369s] copying resource/dobot_demo -> /home/lcmj2803/dobot_ws/src/install/dobot_demo/share/ament_index/resource_index/packages
+[2.369s] copying package.xml -> /home/lcmj2803/dobot_ws/src/install/dobot_demo/share/dobot_demo
+[2.369s] running install_egg_info
+[2.371s] Copying ../../build/dobot_demo/dobot_demo.egg-info to /home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages/dobot_demo-0.0.0-py3.10.egg-info
+[2.373s] running install_scripts
+[2.398s] writing list of installed files to '/home/lcmj2803/dobot_ws/src/build/dobot_demo/install.log'
+[2.457s] Invoked command in '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_demo' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4 LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/src/build/dobot_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lcmj2803/dobot_ws/src/install/dobot_demo/lib/python3.10/site-packages:/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/dobot_demo build --build-base /home/lcmj2803/dobot_ws/src/build/dobot_demo/build install --record /home/lcmj2803/dobot_ws/src/build/dobot_demo/install.log --single-version-externally-managed install_data

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing manifest file '../../../build/dobot_demo/dobot_demo.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo
+byte-compiling /home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo/demo.py to demo.cpython-310.pyc
+byte-compiling /home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/dobot_demo -> /home/lcmj2803/dobot_ws/install/dobot_demo/share/ament_index/resource_index/packages
+copying package.xml -> /home/lcmj2803/dobot_ws/install/dobot_demo/share/dobot_demo
+running install_egg_info
+Copying ../../../build/dobot_demo/dobot_demo.egg-info to /home/lcmj2803/dobot_ws/install/dobot_demo/lib/python3.10/site-packages/dobot_demo-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/lcmj2803/dobot_ws/build/dobot_demo/install.log'

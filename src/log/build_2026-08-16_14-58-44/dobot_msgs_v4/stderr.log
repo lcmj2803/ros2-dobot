@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:50 (file):
+  file INSTALL cannot set modification time on
+  "/home/lcmj2803/dobot_ws/src/install/dobot_msgs_v4/include/dobot_msgs_v4/dobot_msgs_v4/srv/detail/set_payload__functions.h":
+  No such file or directory.
+
+[0m

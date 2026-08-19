@@ -1,0 +1,4 @@
+Invoking command in '/home/lcmj2803/dobot_ws/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cra_description -- -j16 -l16
+Invoked command in '/home/lcmj2803/dobot_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cra_description -- -j16 -l16
+Invoking command in '/home/lcmj2803/dobot_ws/build/cra_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cra_description
+Invoked command in '/home/lcmj2803/dobot_ws/build/cra_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cra_description

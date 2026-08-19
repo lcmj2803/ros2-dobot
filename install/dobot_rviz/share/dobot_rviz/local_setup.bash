@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_rviz/ament_cmake_environment_hooks/local_setup.bash

@@ -1,0 +1,494 @@
+[0.000000] (-) TimerEvent: {}
+[0.000367] (cra_description) JobQueued: {'identifier': 'cra_description', 'dependencies': OrderedDict()}
+[0.000446] (dobot_msgs_v4) JobQueued: {'identifier': 'dobot_msgs_v4', 'dependencies': OrderedDict()}
+[0.000523] (dobot_rviz) JobQueued: {'identifier': 'dobot_rviz', 'dependencies': OrderedDict()}
+[0.000566] (cr10_moveit) JobQueued: {'identifier': 'cr10_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000600] (cr10af_moveit) JobQueued: {'identifier': 'cr10af_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000631] (cr12_moveit) JobQueued: {'identifier': 'cr12_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000661] (cr16_moveit) JobQueued: {'identifier': 'cr16_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000688] (cr20_moveit) JobQueued: {'identifier': 'cr20_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000716] (cr20af_moveit) JobQueued: {'identifier': 'cr20af_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000743] (cr30h_moveit) JobQueued: {'identifier': 'cr30h_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000772] (cr3_moveit) JobQueued: {'identifier': 'cr3_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000799] (cr3af_moveit) JobQueued: {'identifier': 'cr3af_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000824] (cr5_moveit) JobQueued: {'identifier': 'cr5_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000850] (cr5af_moveit) JobQueued: {'identifier': 'cr5af_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000877] (cr7_moveit) JobQueued: {'identifier': 'cr7_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.000904] (dobot_bringup_v4) JobQueued: {'identifier': 'dobot_bringup_v4', 'dependencies': OrderedDict([('dobot_msgs_v4', '/home/lcmj2803/dobot_ws/install/dobot_msgs_v4')])}
+[0.000935] (dobot_demo) JobQueued: {'identifier': 'dobot_demo', 'dependencies': OrderedDict([('dobot_msgs_v4', '/home/lcmj2803/dobot_ws/install/dobot_msgs_v4')])}
+[0.000961] (dobot_gazebo) JobQueued: {'identifier': 'dobot_gazebo', 'dependencies': OrderedDict([('cra_description', '/home/lcmj2803/dobot_ws/install/cra_description')])}
+[0.000988] (dobot_moveit) JobQueued: {'identifier': 'dobot_moveit', 'dependencies': OrderedDict([('dobot_msgs_v4', '/home/lcmj2803/dobot_ws/install/dobot_msgs_v4')])}
+[0.001022] (me6_moveit) JobQueued: {'identifier': 'me6_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.001049] (nova2_moveit) JobQueued: {'identifier': 'nova2_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.001076] (nova2s_moveit) JobQueued: {'identifier': 'nova2s_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.001102] (nova5_moveit) JobQueued: {'identifier': 'nova5_moveit', 'dependencies': OrderedDict([('dobot_rviz', '/home/lcmj2803/dobot_ws/install/dobot_rviz')])}
+[0.001128] (servo_action) JobQueued: {'identifier': 'servo_action', 'dependencies': OrderedDict([('dobot_msgs_v4', '/home/lcmj2803/dobot_ws/install/dobot_msgs_v4')])}
+[0.001154] (dobot_rviz) JobStarted: {'identifier': 'dobot_rviz'}
+[0.008134] (dobot_msgs_v4) JobStarted: {'identifier': 'dobot_msgs_v4'}
+[0.011981] (cra_description) JobStarted: {'identifier': 'cra_description'}
+[0.017958] (dobot_rviz) JobProgress: {'identifier': 'dobot_rviz', 'progress': 'cmake'}
+[0.018434] (dobot_rviz) Command: {'cmd': ['/usr/bin/cmake', '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_rviz', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/dobot_rviz'], 'cwd': '/home/lcmj2803/dobot_ws/build/dobot_rviz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/dobot_rviz'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.023897] (dobot_msgs_v4) JobProgress: {'identifier': 'dobot_msgs_v4', 'progress': 'cmake'}
+[0.025093] (dobot_msgs_v4) Command: {'cmd': ['/usr/bin/cmake', '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/dobot_msgs_v4', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4'], 'cwd': '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.031017] (cra_description) JobProgress: {'identifier': 'cra_description', 'progress': 'cmake'}
+[0.033444] (cra_description) Command: {'cmd': ['/usr/bin/cmake', '/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cra_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/cra_description'], 'cwd': '/home/lcmj2803/dobot_ws/build/cra_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/cra_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098351] (-) TimerEvent: {}
+[0.111752] (dobot_rviz) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.117027] (dobot_msgs_v4) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.124255] (cra_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.198671] (dobot_rviz) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.198987] (-) TimerEvent: {}
+[0.206937] (dobot_msgs_v4) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.210071] (dobot_rviz) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.212023] (cra_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.217045] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.222447] (cra_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299148] (-) TimerEvent: {}
+[0.315195] (dobot_rviz) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.317349] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.323186] (cra_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.324696] (dobot_rviz) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.325032] (dobot_rviz) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.325464] (dobot_rviz) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.326615] (dobot_msgs_v4) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.326903] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.327397] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.329516] (dobot_rviz) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.331282] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.333454] (cra_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.333819] (cra_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.334363] (cra_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.338397] (cra_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399329] (-) TimerEvent: {}
+[0.444314] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.444958] (dobot_rviz) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.454536] (cra_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.454829] (dobot_msgs_v4) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.455147] (dobot_rviz) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.455356] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.455573] (dobot_rviz) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.455892] (dobot_msgs_v4) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.456114] (dobot_rviz) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.457867] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.458172] (dobot_rviz) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.464097] (cra_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.464396] (cra_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.465013] (cra_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.466878] (cra_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.499466] (-) TimerEvent: {}
+[0.600156] (-) TimerEvent: {}
+[0.700552] (-) TimerEvent: {}
+[0.800923] (-) TimerEvent: {}
+[0.901290] (-) TimerEvent: {}
+[1.001710] (-) TimerEvent: {}
+[1.102144] (-) TimerEvent: {}
+[1.202550] (-) TimerEvent: {}
+[1.302909] (-) TimerEvent: {}
+[1.403294] (-) TimerEvent: {}
+[1.432184] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.434443] (cra_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.451180] (dobot_rviz) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.503475] (-) TimerEvent: {}
+[1.518221] (dobot_msgs_v4) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.519386] (cra_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.539703] (dobot_rviz) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.541415] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.571052] (dobot_rviz) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.0 (/usr/share/ament_lint_auto/cmake)\n'}
+[1.589424] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.594426] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.603597] (-) TimerEvent: {}
+[1.603909] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.617912] (dobot_msgs_v4) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.628529] (cra_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.634203] (cra_description) StdoutLine: {'line': b'-- Generating done\n'}
+[1.636081] (cra_description) StdoutLine: {'line': b'-- Build files have been written to: /home/lcmj2803/dobot_ws/build/cra_description\n'}
+[1.637276] (dobot_msgs_v4) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.645176] (cra_description) CommandEnded: {'returncode': 0}
+[1.646009] (cra_description) JobProgress: {'identifier': 'cra_description', 'progress': 'build'}
+[1.648270] (cra_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lcmj2803/dobot_ws/build/cra_description', '--', '-j16', '-l16'], 'cwd': '/home/lcmj2803/dobot_ws/build/cra_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/cra_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.686628] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.689031] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.703765] (-) TimerEvent: {}
+[1.705112] (cra_description) CommandEnded: {'returncode': 0}
+[1.742762] (cra_description) JobProgress: {'identifier': 'cra_description', 'progress': 'install'}
+[1.748609] (dobot_rviz) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.751631] (dobot_rviz) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.753445] (dobot_rviz) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[1.755599] (cra_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lcmj2803/dobot_ws/build/cra_description'], 'cwd': '/home/lcmj2803/dobot_ws/build/cra_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/cra_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.764840] (cra_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.765379] (dobot_rviz) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.765652] (cra_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.765877] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/ament_index/resource_index/package_run_dependencies/cra_description\n'}
+[1.766734] (dobot_rviz) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.771055] (dobot_rviz) StdoutLine: {'line': b'-- Generating done\n'}
+[1.772239] (dobot_rviz) StdoutLine: {'line': b'-- Build files have been written to: /home/lcmj2803/dobot_ws/build/dobot_rviz\n'}
+[1.778229] (dobot_rviz) CommandEnded: {'returncode': 0}
+[1.779297] (dobot_rviz) JobProgress: {'identifier': 'dobot_rviz', 'progress': 'build'}
+[1.780689] (dobot_rviz) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lcmj2803/dobot_ws/build/dobot_rviz', '--', '-j16', '-l16'], 'cwd': '/home/lcmj2803/dobot_ws/build/dobot_rviz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/dobot_rviz'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.781462] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/ament_index/resource_index/parent_prefix_path/cra_description\n'}
+[1.791616] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/environment/ament_prefix_path.sh\n'}
+[1.803942] (-) TimerEvent: {}
+[1.804581] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/environment/ament_prefix_path.dsv\n'}
+[1.816968] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/environment/path.sh\n'}
+[1.830359] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/environment/path.dsv\n'}
+[1.834926] (dobot_rviz) CommandEnded: {'returncode': 0}
+[1.840166] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.844364] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/local_setup.bash\n'}
+[1.857316] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/local_setup.sh\n'}
+[1.867645] (dobot_rviz) JobProgress: {'identifier': 'dobot_rviz', 'progress': 'install'}
+[1.868879] (dobot_rviz) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lcmj2803/dobot_ws/build/dobot_rviz'], 'cwd': '/home/lcmj2803/dobot_ws/build/dobot_rviz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'lcmj2803'), ('PT8HOME', '/opt/pt'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.2.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lcmj2803'), ('OLDPWD', '/home/lcmj2803'), ('DESKTOP_SESSION', 'ubuntu'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('NIX_PROFILES', '/nix/var/nix/profiles/default /home/lcmj2803/.nix-profile'), ('MANAGERPID', '2257'), ('SYSTEMD_EXEC_PID', '2613'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8440'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/lcmj2803/dobot_ws/install'), ('LOGNAME', 'lcmj2803'), ('SUMO_HOME', '/usr/share/sumo'), ('JOURNAL_STREAM', '8:28818'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'lcmj2803'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PATH', '/opt/ros/humble/bin:/home/lcmj2803/.nix-profile/bin:/home/lcmj2803/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lcmj2803:@/tmp/.ICE-unix/2408,unix/lcmj2803:/tmp/.ICE-unix/2408'), ('INVOCATION_ID', '910db975400144b1883629529e30da2a'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TZ7HT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:a2fbabdc-51ef-4934-9c84-94d7e26cf6c1'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('NIX_SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/lcmj2803/dobot_ws/build/dobot_rviz'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/lcmj2803/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/lcmj2803/.nix-profile/share:/nix/var/nix/profiles/default/share'), ('PYTHONPATH', '/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.870290] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/local_setup.zsh\n'}
+[1.878982] (dobot_rviz) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.879624] (dobot_rviz) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.880145] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/launch/dobot_rviz.launch.py\n'}
+[1.883020] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/local_setup.dsv\n'}
+[1.885776] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.893695] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr10_robot.urdf\n'}
+[1.898047] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/package.dsv\n'}
+[1.904117] (-) TimerEvent: {}
+[1.906801] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr10af_robot.urdf\n'}
+[1.912017] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/ament_index/resource_index/packages/cra_description\n'}
+[1.920305] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr12_robot.urdf\n'}
+[1.925803] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/cmake/cra_descriptionConfig.cmake\n'}
+[1.933527] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr16_robot.urdf\n'}
+[1.941224] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/cmake/cra_descriptionConfig-version.cmake\n'}
+[1.946491] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr20_robot.urdf\n'}
+[1.954094] (dobot_msgs_v4) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.955189] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/package.xml\n'}
+[1.961131] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr20af_urdf.urdf\n'}
+[1.965677] (dobot_msgs_v4) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.968556] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr10_robot.xacro\n'}
+[1.975938] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr30h_robot.urdf\n'}
+[1.983565] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr10af_robot.xacro\n'}
+[1.989205] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr3_robot.urdf\n'}
+[1.996874] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr12_robot.xacro\n'}
+[2.001650] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr3af_urdf.urdf\n'}
+[2.004238] (-) TimerEvent: {}
+[2.010279] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr16_robot.xacro\n'}
+[2.014170] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr5_robot.urdf\n'}
+[2.023825] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr20_robot.xacro\n'}
+[2.028877] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr5af_urdf.urdf\n'}
+[2.036994] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr20af_robot.xacro\n'}
+[2.044409] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/cr7_robot.urdf\n'}
+[2.050083] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr30h_robot.xacro\n'}
+[2.058458] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/me6_robot.urdf\n'}
+[2.063751] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr3_robot.xacro\n'}
+[2.072915] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova2_robot.urdf\n'}
+[2.077184] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr3af_robot.xacro\n'}
+[2.080838] (dobot_msgs_v4) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.081384] (dobot_msgs_v4) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.086627] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova2s_robot.urdf\n'}
+[2.090014] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr5_robot.xacro\n'}
+[2.100200] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/urdf/nova5_robot.urdf\n'}
+[2.102997] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr5af_robot.xacro\n'}
+[2.104391] (-) TimerEvent: {}
+[2.113921] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/rviz/urdf.rviz\n'}
+[2.115848] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/cr7_robot.xacro\n'}
+[2.129024] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/me6_robot.xacro\n'}
+[2.130968] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link1.STL\n'}
+[2.143801] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/nova2_robot.xacro\n'}
+[2.144252] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link2.STL\n'}
+[2.156964] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/nova2s_robot.xacro\n'}
+[2.157266] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link3.STL\n'}
+[2.170155] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link4.STL\n'}
+[2.170677] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/urdf/nova5_robot.xacro\n'}
+[2.183122] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link5.STL\n'}
+[2.184977] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link1.STL\n'}
+[2.191235] (dobot_msgs_v4) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.192569] (dobot_msgs_v4) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.196008] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/Link6.STL\n'}
+[2.197689] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link2.STL\n'}
+[2.204599] (-) TimerEvent: {}
+[2.208654] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10/base_link.STL\n'}
+[2.211154] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link3.STL\n'}
+[2.222639] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J1.STL\n'}
+[2.225487] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link4.STL\n'}
+[2.236523] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J2.STL\n'}
+[2.238540] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link5.STL\n'}
+[2.250029] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J3.STL\n'}
+[2.251442] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/Link6.STL\n'}
+[2.263251] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J4.STL\n'}
+[2.263788] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10/base_link.STL\n'}
+[2.276840] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J5.STL\n'}
+[2.277352] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J1.STL\n'}
+[2.277949] (dobot_msgs_v4) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[2.278398] (dobot_msgs_v4) StdoutLine: {'line': b'See also "/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/CMakeFiles/CMakeOutput.log".\n'}
+[2.278659] (dobot_msgs_v4) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:23 (find_package):\n'}
+[2.278927] (dobot_msgs_v4) StderrLine: {'line': b'  By not providing "Findrosidl_default_generators.cmake" in CMAKE_MODULE_PATH\n'}
+[2.279088] (dobot_msgs_v4) StderrLine: {'line': b'  this project has asked CMake to find a package configuration file provided\n'}
+[2.279236] (dobot_msgs_v4) StderrLine: {'line': b'  by "rosidl_default_generators", but CMake did not find one.\n'}
+[2.279381] (dobot_msgs_v4) StderrLine: {'line': b'\n'}
+[2.279562] (dobot_msgs_v4) StderrLine: {'line': b'  Could not find a package configuration file provided by\n'}
+[2.279740] (dobot_msgs_v4) StderrLine: {'line': b'  "rosidl_default_generators" with any of the following names:\n'}
+[2.279870] (dobot_msgs_v4) StderrLine: {'line': b'\n'}
+[2.279942] (dobot_msgs_v4) StderrLine: {'line': b'    rosidl_default_generatorsConfig.cmake\n'}
+[2.280013] (dobot_msgs_v4) StderrLine: {'line': b'    rosidl_default_generators-config.cmake\n'}
+[2.280083] (dobot_msgs_v4) StderrLine: {'line': b'\n'}
+[2.280151] (dobot_msgs_v4) StderrLine: {'line': b'  Add the installation prefix of "rosidl_default_generators" to\n'}
+[2.280215] (dobot_msgs_v4) StderrLine: {'line': b'  CMAKE_PREFIX_PATH or set "rosidl_default_generators_DIR" to a directory\n'}
+[2.280279] (dobot_msgs_v4) StderrLine: {'line': b'  containing one of the above files.  If "rosidl_default_generators" provides\n'}
+[2.280344] (dobot_msgs_v4) StderrLine: {'line': b'  a separate development package or SDK, be sure it has been installed.\n'}
+[2.280409] (dobot_msgs_v4) StderrLine: {'line': b'\n'}
+[2.280479] (dobot_msgs_v4) StderrLine: {'line': b'\x1b[0m\n'}
+[2.290694] (dobot_msgs_v4) CommandEnded: {'returncode': 1}
+[2.291301] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J2.STL\n'}
+[2.291829] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/J6.STL\n'}
+[2.303258] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J3.STL\n'}
+[2.303859] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr10af/base_link.STL\n'}
+[2.304696] (-) TimerEvent: {}
+[2.316227] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J4.STL\n'}
+[2.317570] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J1.STL\n'}
+[2.319250] (dobot_msgs_v4) JobEnded: {'identifier': 'dobot_msgs_v4', 'rc': 1}
+[2.329329] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J2.STL\n'}
+[2.329876] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J5.STL\n'}
+[2.343419] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J3.STL\n'}
+[2.343750] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/J6.STL\n'}
+[2.356860] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr10af/base_link.STL\n'}
+[2.357138] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J4.STL\n'}
+[2.369733] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J5.STL\n'}
+[2.370155] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J1.STL\n'}
+[2.382356] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/J6.STL\n'}
+[2.382846] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J2.STL\n'}
+[2.395438] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr12/base_link0.STL\n'}
+[2.395954] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J3.STL\n'}
+[2.404900] (-) TimerEvent: {}
+[2.409089] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link1.STL\n'}
+[2.409399] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J4.STL\n'}
+[2.421825] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J5.STL\n'}
+[2.422221] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link2.STL\n'}
+[2.434782] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link3.STL\n'}
+[2.435113] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/J6.STL\n'}
+[2.448416] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link4.STL\n'}
+[2.448840] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr12/base_link0.STL\n'}
+[2.461936] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link5.STL\n'}
+[2.462250] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link1.STL\n'}
+[2.474348] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/Link6.STL\n'}
+[2.474688] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link2.STL\n'}
+[2.487335] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr16/base_link.STL\n'}
+[2.487774] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link3.STL\n'}
+[2.500524] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link4.STL\n'}
+[2.500840] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link1.STL\n'}
+[2.505047] (-) TimerEvent: {}
+[2.512869] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link2.STL\n'}
+[2.513297] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link5.STL\n'}
+[2.525964] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link3.STL\n'}
+[2.526427] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/Link6.STL\n'}
+[2.538788] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link4.STL\n'}
+[2.539633] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr16/base_link.STL\n'}
+[2.550993] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link5.STL\n'}
+[2.552561] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link1.STL\n'}
+[2.563135] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/Link6.STL\n'}
+[2.566006] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link2.STL\n'}
+[2.576617] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20/base_link.STL\n'}
+[2.578615] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link3.STL\n'}
+[2.590266] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J1.STL\n'}
+[2.592630] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link4.STL\n'}
+[2.604189] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J2.STL\n'}
+[2.605192] (-) TimerEvent: {}
+[2.605691] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link5.STL\n'}
+[2.617087] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/Link6.STL\n'}
+[2.617485] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J3.STL\n'}
+[2.629822] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J4.STL\n'}
+[2.630233] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20/base_link.STL\n'}
+[2.643014] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J5.STL\n'}
+[2.644204] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J1.STL\n'}
+[2.655587] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/J6.STL\n'}
+[2.656599] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J2.STL\n'}
+[2.668474] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr20af/base_link.STL\n'}
+[2.669546] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J3.STL\n'}
+[2.682136] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J1.STL\n'}
+[2.682447] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J4.STL\n'}
+[2.695628] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J5.STL\n'}
+[2.696153] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J2.STL\n'}
+[2.705383] (-) TimerEvent: {}
+[2.708978] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J3.STL\n'}
+[2.709600] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/J6.STL\n'}
+[2.722204] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr20af/base_link.STL\n'}
+[2.722556] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J4.STL\n'}
+[2.735279] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J5.STL\n'}
+[2.736029] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J1.STL\n'}
+[2.748522] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/J6.STL\n'}
+[2.749118] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J2.STL\n'}
+[2.762467] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3/base_link.STL\n'}
+[2.762802] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J3.STL\n'}
+[2.776480] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J4.STL\n'}
+[2.776969] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link1.STL\n'}
+[2.790219] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J5.STL\n'}
+[2.790546] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link2.STL\n'}
+[2.802762] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/J6.STL\n'}
+[2.803196] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link3.STL\n'}
+[2.805519] (-) TimerEvent: {}
+[2.815610] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link4.STL\n'}
+[2.816112] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3/base_link.STL\n'}
+[2.828774] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link5.STL\n'}
+[2.829128] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link1.STL\n'}
+[2.841989] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link2.STL\n'}
+[2.842442] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/Link6.STL\n'}
+[2.855697] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr30h/base_link.STL\n'}
+[2.856079] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link3.STL\n'}
+[2.868581] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J1.STL\n'}
+[2.868901] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link4.STL\n'}
+[2.881794] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J2.STL\n'}
+[2.882128] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link5.STL\n'}
+[2.895145] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/Link6.STL\n'}
+[2.895357] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J3.STL\n'}
+[2.905704] (-) TimerEvent: {}
+[2.908607] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J4.STL\n'}
+[2.909055] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr30h/base_link.STL\n'}
+[2.922739] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J5.STL\n'}
+[2.923106] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J1.STL\n'}
+[2.936099] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/J6.STL\n'}
+[2.936516] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J2.STL\n'}
+[2.949158] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr3af/base_link.STL\n'}
+[2.949623] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J3.STL\n'}
+[2.962690] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J1.STL\n'}
+[2.963042] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J4.STL\n'}
+[2.975660] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J2.STL\n'}
+[2.977397] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J5.STL\n'}
+[2.988218] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J3.STL\n'}
+[2.990100] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/J6.STL\n'}
+[3.000522] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J4.STL\n'}
+[3.002568] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr3af/base_link.STL\n'}
+[3.005815] (-) TimerEvent: {}
+[3.013494] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J5.STL\n'}
+[3.015271] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J1.STL\n'}
+[3.026157] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/J6.STL\n'}
+[3.027981] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J2.STL\n'}
+[3.039403] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5/base_link.STL\n'}
+[3.042078] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J3.STL\n'}
+[3.053727] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J1.STL\n'}
+[3.055969] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J4.STL\n'}
+[3.066603] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J2.STL\n'}
+[3.067757] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J5.STL\n'}
+[3.079835] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J3.STL\n'}
+[3.080954] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/J6.STL\n'}
+[3.092445] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J4.STL\n'}
+[3.094882] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5/base_link.STL\n'}
+[3.105420] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J5.STL\n'}
+[3.105924] (-) TimerEvent: {}
+[3.107776] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J1.STL\n'}
+[3.119596] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/J6.STL\n'}
+[3.120361] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J2.STL\n'}
+[3.133011] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr5af/base_link.STL\n'}
+[3.133564] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J3.STL\n'}
+[3.145871] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J1.STL\n'}
+[3.146126] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J4.STL\n'}
+[3.159036] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J2.STL\n'}
+[3.159342] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J5.STL\n'}
+[3.171179] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J3.STL\n'}
+[3.172662] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/J6.STL\n'}
+[3.184706] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J4.STL\n'}
+[3.185441] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr5af/base_link.STL\n'}
+[3.197968] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J5.STL\n'}
+[3.198284] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J1.STL\n'}
+[3.206117] (-) TimerEvent: {}
+[3.211187] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/J6.STL\n'}
+[3.211559] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J2.STL\n'}
+[3.224093] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J3.STL\n'}
+[3.224418] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/cr7/base_link0.STL\n'}
+[3.237242] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J4.STL\n'}
+[3.237518] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link1.STL\n'}
+[3.249678] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link2.STL\n'}
+[3.250423] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J5.STL\n'}
+[3.263238] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link3.STL\n'}
+[3.264119] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/J6.STL\n'}
+[3.275904] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link4.STL\n'}
+[3.277660] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/cr7/base_link0.STL\n'}
+[3.288225] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link5.STL\n'}
+[3.291317] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link1.STL\n'}
+[3.300906] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/Link6.STL\n'}
+[3.303366] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link2.STL\n'}
+[3.306244] (-) TimerEvent: {}
+[3.314224] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/me6/base_link.STL\n'}
+[3.317304] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link3.STL\n'}
+[3.327986] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link1.STL\n'}
+[3.329160] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link4.STL\n'}
+[3.341672] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link2.STL\n'}
+[3.341954] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link5.STL\n'}
+[3.354870] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/Link6.STL\n'}
+[3.355216] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link3.STL\n'}
+[3.367422] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/me6/base_link.STL\n'}
+[3.367647] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link4.STL\n'}
+[3.380443] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link1.STL\n'}
+[3.380794] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link5.STL\n'}
+[3.392689] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link2.STL\n'}
+[3.393974] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/Link6.STL\n'}
+[3.405052] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link3.STL\n'}
+[3.406395] (-) TimerEvent: {}
+[3.407164] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2/base_link.STL\n'}
+[3.418632] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link4.STL\n'}
+[3.420519] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link1.STL\n'}
+[3.431345] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link5.STL\n'}
+[3.432573] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link2.STL\n'}
+[3.445329] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/Link6.STL\n'}
+[3.445798] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link3.STL\n'}
+[3.458125] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link4.STL\n'}
+[3.458470] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2/base_link.STL\n'}
+[3.470881] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link5.STL\n'}
+[3.471329] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link1.STL\n'}
+[3.484428] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/Link6.STL\n'}
+[3.484761] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link2.STL\n'}
+[3.497108] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova2s/base_link.STL\n'}
+[3.497415] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link3.STL\n'}
+[3.506553] (-) TimerEvent: {}
+[3.510003] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link4.STL\n'}
+[3.510405] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link1.STL\n'}
+[3.522607] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link2.STL\n'}
+[3.523293] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link5.STL\n'}
+[3.536316] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link3.STL\n'}
+[3.536775] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/Link6.STL\n'}
+[3.550188] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link4.STL\n'}
+[3.550517] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova2s/base_link.STL\n'}
+[3.563247] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link1.STL\n'}
+[3.563643] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link5.STL\n'}
+[3.575626] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/Link6.STL\n'}
+[3.576107] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link2.STL\n'}
+[3.588236] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link3.STL\n'}
+[3.588779] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/meshes/nova5/base_link.STL\n'}
+[3.600855] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link4.STL\n'}
+[3.601376] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/lib/dobot_rviz/joint_state_relay.py\n'}
+[3.606754] (-) TimerEvent: {}
+[3.613867] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link5.STL\n'}
+[3.614287] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/package_run_dependencies/dobot_rviz\n'}
+[3.627377] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/Link6.STL\n'}
+[3.627732] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/parent_prefix_path/dobot_rviz\n'}
+[3.641438] (cra_description) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/cra_description/share/cra_description/meshes/nova5/base_link.STL\n'}
+[3.641880] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.sh\n'}
+[3.654815] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/ament_prefix_path.dsv\n'}
+[3.658897] (cra_description) JobEnded: {'identifier': 'cra_description', 'rc': 'SIGINT'}
+[3.667851] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/path.sh\n'}
+[3.681954] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/environment/path.dsv\n'}
+[3.696059] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.bash\n'}
+[3.706897] (-) TimerEvent: {}
+[3.710333] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.sh\n'}
+[3.725155] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.zsh\n'}
+[3.739300] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/local_setup.dsv\n'}
+[3.753456] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/package.dsv\n'}
+[3.766570] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/ament_index/resource_index/packages/dobot_rviz\n'}
+[3.780529] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig.cmake\n'}
+[3.793386] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/cmake/dobot_rvizConfig-version.cmake\n'}
+[3.806928] (dobot_rviz) StdoutLine: {'line': b'-- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_rviz/share/dobot_rviz/package.xml\n'}
+[3.807136] (-) TimerEvent: {}
+[3.822764] (dobot_rviz) JobEnded: {'identifier': 'dobot_rviz', 'rc': 'SIGINT'}
+[3.834005] (cr10_moveit) JobSkipped: {'identifier': 'cr10_moveit'}
+[3.834138] (cr10af_moveit) JobSkipped: {'identifier': 'cr10af_moveit'}
+[3.834186] (cr12_moveit) JobSkipped: {'identifier': 'cr12_moveit'}
+[3.834228] (cr16_moveit) JobSkipped: {'identifier': 'cr16_moveit'}
+[3.834270] (cr20_moveit) JobSkipped: {'identifier': 'cr20_moveit'}
+[3.834313] (cr20af_moveit) JobSkipped: {'identifier': 'cr20af_moveit'}
+[3.834355] (cr30h_moveit) JobSkipped: {'identifier': 'cr30h_moveit'}
+[3.834399] (cr3_moveit) JobSkipped: {'identifier': 'cr3_moveit'}
+[3.834442] (cr3af_moveit) JobSkipped: {'identifier': 'cr3af_moveit'}
+[3.834486] (cr5_moveit) JobSkipped: {'identifier': 'cr5_moveit'}
+[3.834543] (cr5af_moveit) JobSkipped: {'identifier': 'cr5af_moveit'}
+[3.834594] (cr7_moveit) JobSkipped: {'identifier': 'cr7_moveit'}
+[3.834636] (dobot_bringup_v4) JobSkipped: {'identifier': 'dobot_bringup_v4'}
+[3.834680] (dobot_demo) JobSkipped: {'identifier': 'dobot_demo'}
+[3.834723] (dobot_gazebo) JobSkipped: {'identifier': 'dobot_gazebo'}
+[3.834763] (dobot_moveit) JobSkipped: {'identifier': 'dobot_moveit'}
+[3.834807] (me6_moveit) JobSkipped: {'identifier': 'me6_moveit'}
+[3.834850] (nova2_moveit) JobSkipped: {'identifier': 'nova2_moveit'}
+[3.834895] (nova2s_moveit) JobSkipped: {'identifier': 'nova2s_moveit'}
+[3.834944] (nova5_moveit) JobSkipped: {'identifier': 'nova5_moveit'}
+[3.834990] (servo_action) JobSkipped: {'identifier': 'servo_action'}
+[3.835037] (-) EventReactorShutdown: {}

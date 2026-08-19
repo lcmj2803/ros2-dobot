@@ -1,0 +1,63 @@
+[0.273s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/nova5_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/nova5_moveit
+[0.562s] -- The C compiler identification is GNU 11.4.0
+[0.857s] -- The CXX compiler identification is GNU 11.4.0
+[0.895s] -- Detecting C compiler ABI info
+[1.237s] -- Detecting C compiler ABI info - done
+[1.265s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.269s] -- Detecting C compile features
+[1.273s] -- Detecting C compile features - done
+[1.283s] -- Detecting CXX compiler ABI info
+[1.635s] -- Detecting CXX compiler ABI info - done
+[1.669s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.669s] -- Detecting CXX compile features
+[1.675s] -- Detecting CXX compile features - done
+[1.685s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.500s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.774s] -- Configuring done
+[3.781s] -- Generating done
+[3.783s] -- Build files have been written to: /home/lcmj2803/dobot_ws/src/build/nova5_moveit
+[3.791s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/nova5_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/nova5_moveit
+[3.793s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/nova5_moveit -- -j16 -l16
+[3.859s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/nova5_moveit -- -j16 -l16
+[3.905s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/nova5_moveit
+[3.915s] -- Install configuration: ""
+[3.915s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/ament_index/resource_index/package_run_dependencies/nova5_moveit
+[3.916s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/ament_index/resource_index/parent_prefix_path/nova5_moveit
+[3.916s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/environment/ament_prefix_path.sh
+[3.916s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/environment/ament_prefix_path.dsv
+[3.916s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/environment/path.sh
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/environment/path.dsv
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/local_setup.bash
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/local_setup.sh
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/local_setup.zsh
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/local_setup.dsv
+[3.917s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/package.dsv
+[3.918s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/ament_index/resource_index/packages/nova5_moveit
+[3.918s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/cmake/nova5_moveitConfig.cmake
+[3.918s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/cmake/nova5_moveitConfig-version.cmake
+[3.919s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/package.xml
+[3.919s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch
+[3.919s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/dobot_moveit.launch.py
+[3.919s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/spawn_controllers.launch.py
+[3.920s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/static_virtual_joint_tfs.launch.py
+[3.920s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/moveit_rviz.launch.py
+[3.920s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/warehouse_db.launch.py
+[3.920s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/setup_assistant.launch.py
+[3.921s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/demo.launch.py
+[3.921s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/moveit_gazebo.launch.py
+[3.921s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/rsp.launch.py
+[3.922s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/launch/move_group.launch.py
+[3.922s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config
+[3.922s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/ros2_controllers.yaml
+[3.923s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/ompl_planning.yaml
+[3.923s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/nova5_robot.urdf.xacro
+[3.923s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/nova5_robot.srdf
+[3.923s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/initial_positions.yaml
+[3.924s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/moveit_controllers.yaml
+[3.924s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/moveit.rviz
+[3.924s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/pilz_cartesian_limits.yaml
+[3.924s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/nova5_robot.ros2_control.xacro
+[3.925s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/joint_limits.yaml
+[3.925s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/config/kinematics.yaml
+[3.925s] -- Installing: /home/lcmj2803/dobot_ws/src/install/nova5_moveit/share/nova5_moveit/.setup_assistant
+[3.929s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/nova5_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/nova5_moveit

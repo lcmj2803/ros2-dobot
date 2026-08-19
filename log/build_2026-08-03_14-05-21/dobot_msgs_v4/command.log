@@ -1,0 +1,4 @@
+Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_msgs_v4 -- -j16 -l16
+Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_msgs_v4 -- -j16 -l16
+Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_msgs_v4
+Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_msgs_v4' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_msgs_v4

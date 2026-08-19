@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_generator_c/dobot_msgs_v4/srv/detail/get_input_float__type_support.h

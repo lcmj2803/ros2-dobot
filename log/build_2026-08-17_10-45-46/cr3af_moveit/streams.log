@@ -1,0 +1,53 @@
+[0.109s] Invoking command in '/home/lcmj2803/dobot_ws/build/cr3af_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cr3af_moveit -- -j16 -l16
+[0.211s] Invoked command in '/home/lcmj2803/dobot_ws/build/cr3af_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/cr3af_moveit -- -j16 -l16
+[0.349s] Invoking command in '/home/lcmj2803/dobot_ws/build/cr3af_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cr3af_moveit
+[0.373s] -- Install configuration: ""
+[0.373s] -- Execute custom install script
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/ament_index/resource_index/package_run_dependencies/cr3af_moveit
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/ament_index/resource_index/parent_prefix_path/cr3af_moveit
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/environment/ament_prefix_path.sh
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/environment/ament_prefix_path.dsv
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/environment/path.sh
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/environment/path.dsv
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/local_setup.bash
+[0.374s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/local_setup.sh
+[0.375s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/local_setup.zsh
+[0.375s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/local_setup.dsv
+[0.375s] -- Symlinking: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/package.dsv
+[0.384s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/ament_index/resource_index/packages/cr3af_moveit
+[0.384s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/cmake/cr3af_moveitConfig.cmake
+[0.384s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/cmake/cr3af_moveitConfig-version.cmake
+[0.385s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/package.xml
+[0.386s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/demo.launch.cpython-310.pyc
+[0.386s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/dobot_moveit.launch.cpython-310.pyc
+[0.386s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/move_group.launch.cpython-310.pyc
+[0.386s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/moveit_gazebo.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/moveit_rviz.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/rsp.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/setup_assistant.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/spawn_controllers.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/static_virtual_joint_tfs.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/__pycache__/warehouse_db.launch.cpython-310.pyc
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/demo.launch.py
+[0.387s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/dobot_moveit.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/move_group.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/moveit_gazebo.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/moveit_rviz.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/rsp.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/setup_assistant.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/spawn_controllers.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/static_virtual_joint_tfs.launch.py
+[0.388s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/launch/warehouse_db.launch.py
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/cr3af_robot.ros2_control.xacro
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/cr3af_robot.srdf
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/cr3af_robot.urdf.xacro
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/initial_positions.yaml
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/joint_limits.yaml
+[0.389s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/kinematics.yaml
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/moveit.rviz
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/moveit_controllers.yaml
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/ompl_planning.yaml
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/pilz_cartesian_limits.yaml
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/config/ros2_controllers.yaml
+[0.390s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/cr3af_moveit/share/cr3af_moveit/.setup_assistant
+[0.512s] Invoked command in '/home/lcmj2803/dobot_ws/build/cr3af_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/cr3af_moveit

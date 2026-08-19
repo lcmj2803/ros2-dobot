@@ -1,0 +1,25 @@
+[0.022s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_bringup_v4': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:/opt/ros/humble LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_bringup_v4 -- -j16 -l16
+[0.749s] [100%] Built target dobot_bringup_v4_node
+[1.119s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_bringup_v4' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:/opt/ros/humble LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/dobot_bringup_v4 -- -j16 -l16
+[1.170s] Invoking command in '/home/lcmj2803/dobot_ws/build/dobot_bringup_v4': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:/opt/ros/humble LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_bringup_v4
+[1.180s] -- Install configuration: ""
+[1.180s] -- Execute custom install script
+[1.180s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/lib/dobot_bringup_v4/dobot_bringup_v4_node
+[1.181s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/launch/dobot_bringup_ros2.launch.py
+[1.181s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/config/param.json
+[1.181s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/ament_index/resource_index/package_run_dependencies/dobot_bringup_v4
+[1.181s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/ament_index/resource_index/parent_prefix_path/dobot_bringup_v4
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/environment/ament_prefix_path.sh
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/environment/ament_prefix_path.dsv
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/environment/path.sh
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/environment/path.dsv
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/local_setup.bash
+[1.182s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/local_setup.sh
+[1.183s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/local_setup.zsh
+[1.183s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/local_setup.dsv
+[1.183s] -- Symlinking: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/package.dsv
+[1.197s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/ament_index/resource_index/packages/dobot_bringup_v4
+[1.197s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/cmake/dobot_bringup_v4Config.cmake
+[1.197s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/cmake/dobot_bringup_v4Config-version.cmake
+[1.198s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/dobot_bringup_v4/share/dobot_bringup_v4/package.xml
+[1.201s] Invoked command in '/home/lcmj2803/dobot_ws/build/dobot_bringup_v4' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4:/opt/ros/humble LD_LIBRARY_PATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lcmj2803/dobot_ws/install/dobot_msgs_v4/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/dobot_bringup_v4

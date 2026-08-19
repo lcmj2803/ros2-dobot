@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake

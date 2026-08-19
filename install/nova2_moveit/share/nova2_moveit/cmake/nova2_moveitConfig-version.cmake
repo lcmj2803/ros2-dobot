@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/nova2_moveit/ament_cmake_core/nova2_moveitConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_generator_py/dobot_msgs_v4/srv/_power_on.py

@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cr30h_moveit/launch/rsp.launch.py

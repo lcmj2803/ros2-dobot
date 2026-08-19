@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/cr10_moveit/ament_cmake_core/cr10_moveitConfig.cmake

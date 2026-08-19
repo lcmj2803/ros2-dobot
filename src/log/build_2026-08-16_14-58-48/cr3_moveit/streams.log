@@ -1,0 +1,63 @@
+[0.275s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cr3_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/cr3_moveit
+[0.600s] -- The C compiler identification is GNU 11.4.0
+[1.003s] -- The CXX compiler identification is GNU 11.4.0
+[1.035s] -- Detecting C compiler ABI info
+[1.454s] -- Detecting C compiler ABI info - done
+[1.491s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.493s] -- Detecting C compile features
+[1.495s] -- Detecting C compile features - done
+[1.513s] -- Detecting CXX compiler ABI info
+[1.982s] -- Detecting CXX compiler ABI info - done
+[2.011s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.012s] -- Detecting CXX compile features
+[2.019s] -- Detecting CXX compile features - done
+[2.024s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.951s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.425s] -- Configuring done
+[5.429s] -- Generating done
+[5.431s] -- Build files have been written to: /home/lcmj2803/dobot_ws/src/build/cr3_moveit
+[5.529s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/cr3_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/src/install/cr3_moveit
+[5.532s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/cr3_moveit -- -j16 -l16
+[5.648s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/src/build/cr3_moveit -- -j16 -l16
+[5.770s] Invoking command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/cr3_moveit
+[5.794s] -- Install configuration: ""
+[5.794s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/ament_index/resource_index/package_run_dependencies/cr3_moveit
+[5.794s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/ament_index/resource_index/parent_prefix_path/cr3_moveit
+[5.794s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/environment/ament_prefix_path.sh
+[5.794s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/environment/ament_prefix_path.dsv
+[5.794s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/environment/path.sh
+[5.795s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/environment/path.dsv
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/local_setup.bash
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/local_setup.sh
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/local_setup.zsh
+[5.795s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/local_setup.dsv
+[5.795s] -- Installing: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/package.dsv
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/ament_index/resource_index/packages/cr3_moveit
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/cmake/cr3_moveitConfig.cmake
+[5.795s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/cmake/cr3_moveitConfig-version.cmake
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/package.xml
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/dobot_moveit.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/spawn_controllers.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/static_virtual_joint_tfs.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/moveit_rviz.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/warehouse_db.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/setup_assistant.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/demo.launch.py
+[5.796s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/moveit_gazebo.launch.py
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/rsp.launch.py
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/launch/move_group.launch.py
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/ros2_controllers.yaml
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/ompl_planning.yaml
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/cr3_robot.urdf.xacro
+[5.797s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/cr3_robot.ros2_control.xacro
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/initial_positions.yaml
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/moveit_controllers.yaml
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/moveit.rviz
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/pilz_cartesian_limits.yaml
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/joint_limits.yaml
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/kinematics.yaml
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/config/cr3_robot.srdf
+[5.798s] -- Up-to-date: /home/lcmj2803/dobot_ws/src/install/cr3_moveit/share/cr3_moveit/.setup_assistant
+[5.827s] Invoked command in '/home/lcmj2803/dobot_ws/src/build/cr3_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/src/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/src/build/cr3_moveit

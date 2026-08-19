@@ -1,0 +1,60 @@
+[0.105s] Invoking command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/nova2s_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/nova2s_moveit
+[0.124s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.255s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.330s] -- Configuring done
+[0.336s] -- Generating done
+[0.337s] -- Build files have been written to: /home/lcmj2803/dobot_ws/build/nova2s_moveit
+[0.340s] Invoked command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake /home/lcmj2803/dobot_ws/src/DOBOT_6Axis_ROS2_V4/nova2s_moveit -DCMAKE_INSTALL_PREFIX=/home/lcmj2803/dobot_ws/install/nova2s_moveit
+[0.342s] Invoking command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/nova2s_moveit -- -j16 -l16
+[0.384s] Invoked command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --build /home/lcmj2803/dobot_ws/build/nova2s_moveit -- -j16 -l16
+[0.413s] Invoking command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/nova2s_moveit
+[0.422s] -- Install configuration: ""
+[0.422s] -- Execute custom install script
+[0.422s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/ament_index/resource_index/package_run_dependencies/nova2s_moveit
+[0.423s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/ament_index/resource_index/parent_prefix_path/nova2s_moveit
+[0.423s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/environment/ament_prefix_path.sh
+[0.423s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/environment/ament_prefix_path.dsv
+[0.424s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/environment/path.sh
+[0.424s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/environment/path.dsv
+[0.424s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/local_setup.bash
+[0.424s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/local_setup.sh
+[0.424s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/local_setup.zsh
+[0.425s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/local_setup.dsv
+[0.425s] -- Symlinking: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/package.dsv
+[0.436s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/ament_index/resource_index/packages/nova2s_moveit
+[0.436s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/cmake/nova2s_moveitConfig.cmake
+[0.437s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/cmake/nova2s_moveitConfig-version.cmake
+[0.437s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/package.xml
+[0.438s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/demo.launch.cpython-310.pyc
+[0.439s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/dobot_moveit.launch.cpython-310.pyc
+[0.439s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/move_group.launch.cpython-310.pyc
+[0.439s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/moveit_gazebo.launch.cpython-310.pyc
+[0.440s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/moveit_rviz.launch.cpython-310.pyc
+[0.440s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/rsp.launch.cpython-310.pyc
+[0.440s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/setup_assistant.launch.cpython-310.pyc
+[0.440s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/spawn_controllers.launch.cpython-310.pyc
+[0.440s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/static_virtual_joint_tfs.launch.cpython-310.pyc
+[0.441s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/__pycache__/warehouse_db.launch.cpython-310.pyc
+[0.441s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/demo.launch.py
+[0.441s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/dobot_moveit.launch.py
+[0.441s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/move_group.launch.py
+[0.441s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/moveit_gazebo.launch.py
+[0.442s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/moveit_rviz.launch.py
+[0.442s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/rsp.launch.py
+[0.442s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/setup_assistant.launch.py
+[0.442s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/spawn_controllers.launch.py
+[0.443s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/static_virtual_joint_tfs.launch.py
+[0.443s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/launch/warehouse_db.launch.py
+[0.444s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/initial_positions.yaml
+[0.444s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/joint_limits.yaml
+[0.444s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/kinematics.yaml
+[0.444s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/moveit.rviz
+[0.444s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/moveit_controllers.yaml
+[0.445s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/nova2s_robot.ros2_control.xacro
+[0.445s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/nova2s_robot.srdf
+[0.445s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/nova2s_robot.urdf.xacro
+[0.445s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/ompl_planning.yaml
+[0.445s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/pilz_cartesian_limits.yaml
+[0.446s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/config/ros2_controllers.yaml
+[0.446s] -- Up-to-date symlink: /home/lcmj2803/dobot_ws/install/nova2s_moveit/share/nova2s_moveit/.setup_assistant
+[0.450s] Invoked command in '/home/lcmj2803/dobot_ws/build/nova2s_moveit' returned '0': AMENT_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lcmj2803/dobot_ws/install/dobot_rviz:/opt/ros/humble /usr/bin/cmake --install /home/lcmj2803/dobot_ws/build/nova2s_moveit

@@ -1,0 +1,26 @@
+running develop
+running egg_info
+writing manifest file '../../../build/dobot_moveit/dobot_moveit.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lcmj2803/dobot_ws/build/dobot_moveit/build
+creating /home/lcmj2803/dobot_ws/build/dobot_moveit/build/lib
+creating /home/lcmj2803/dobot_ws/build/dobot_moveit/build/lib/dobot_moveit
+copying dobot_moveit/__init__.py -> /home/lcmj2803/dobot_ws/build/dobot_moveit/build/lib/dobot_moveit
+copying dobot_moveit/action_move_server.py -> /home/lcmj2803/dobot_ws/build/dobot_moveit/build/lib/dobot_moveit
+running install
+running install_lib
+creating /home/lcmj2803/dobot_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit
+byte-compiling /home/lcmj2803/dobot_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/lcmj2803/dobot_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit/action_move_server.py to action_move_server.cpython-310.pyc
+running install_data
+copying resource/dobot_moveit -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/ament_index/resource_index/packages
+copying package.xml -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit
+copying launch/dobot_joint.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+copying launch/dobot_moveit.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+copying launch/moveit_demo.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+copying launch/moveit_gazebo.launch.py -> /home/lcmj2803/dobot_ws/install/dobot_moveit/share/dobot_moveit/launch
+running install_egg_info
+Copying ../../../build/dobot_moveit/dobot_moveit.egg-info to /home/lcmj2803/dobot_ws/install/dobot_moveit/lib/python3.10/site-packages/dobot_moveit-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/lcmj2803/dobot_ws/build/dobot_moveit/install.log'

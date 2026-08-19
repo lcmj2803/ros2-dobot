@@ -1,0 +1,1 @@
+/home/lcmj2803/dobot_ws/build/dobot_msgs_v4/rosidl_generator_py/dobot_msgs_v4/_dobot_msgs_v4_s.ep.rosidl_typesupport_c.c
