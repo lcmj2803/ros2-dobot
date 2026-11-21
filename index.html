@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celda Dobot E6 y PLC S7-1500</title>
+<meta name="description" content="Banda Festo controlada por una máquina de estados en un PLC Siemens S7-1500, un Dobot Magician E6 movido con ROS 2 Humble y una base de datos para mantenimiento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#03070B; --card:#08121B; --inset:#060E15; --line:#123349; --track:#0C2131;
+  --text:#BDEBFA; --muted:#5FA9C9; --faded:#3E6E86; --accent:#29C6F2; --active-bg:#0A2232;
+  --glow:rgba(41,198,242,.28); --hover:#E8FBFF; --warn:#F2C14E;
+  --code-bg:#02070C; --kw:#29C6F2; --str:#5FE0C4; --com:#4C7A90; --num:#9ADCF7; --fn:#E8FBFF;
+  --sans:'Space Grotesk',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(circle at 50% 0,rgba(41,198,242,.10),transparent 55%),linear-gradient(rgba(41,198,242,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(41,198,242,.035) 1px,transparent 1px);background-size:100% 100%,32px 32px,32px 32px;background-attachment:fixed;color:var(--text);font-family:var(--mono)}
+a{color:var(--text)}a:hover{color:var(--hover)}
+a:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:40px 16px 56px;display:flex;flex-direction:column;gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.label{font-size:12px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.small{font-size:13px;color:var(--muted);line-height:1.55}
+code{font-family:var(--mono)}
+
+/* Portada: texto a la izquierda, ilustración a la derecha */
+header{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:28px}
+.hero-text{display:flex;flex-direction:column;gap:12px;min-width:0}
+h1{margin:0;font-family:var(--sans);font-weight:700;font-size:clamp(32px,5.4vw,52px);line-height:1.05;color:var(--accent);text-shadow:0 0 18px var(--glow)}
+.hero-art{margin:0;border:1px solid var(--accent);border-radius:14px;overflow:hidden;box-shadow:0 0 28px var(--glow);background:var(--inset)}
+.hero-art img{display:block;width:100%;height:auto}
+.hero-art figcaption{padding:8px 12px;border-top:1px solid var(--line);background:var(--inset)}
+@media (max-width:820px){header{grid-template-columns:1fr}.hero-art{max-width:420px}}
+
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--inset);text-decoration:none;font-size:14px}
+.links a:hover{border-color:var(--accent);box-shadow:0 0 12px var(--glow)}
+
+/* La secuencia: bloques del sistema y estados de la banda */
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.chain a,.chain .step{flex:1 1 150px;border:1px solid var(--accent);border-radius:8px;padding:10px 12px;background:var(--active-bg);display:flex;flex-direction:column;gap:4px;text-decoration:none;box-shadow:0 0 14px var(--glow) inset}
+.chain a:hover{box-shadow:0 0 18px var(--glow)}
+.chain a b,.chain .step b{font-family:var(--sans);font-size:16px;color:var(--text)}
+.chain .arrow{align-self:center;color:var(--muted);font-size:12px;text-align:center}
+.chain .arrow small{display:block;color:var(--faded);font-size:11px;max-width:96px}
+.states{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.states .step{border:1px solid var(--accent);border-radius:8px;padding:10px 12px;background:var(--active-bg);display:flex;flex-direction:column;gap:4px;box-shadow:0 0 14px var(--glow) inset;position:relative}
+.states .step b{font-family:var(--sans);font-size:16px;color:var(--text)}
+.states .step .out{font-size:11.5px;color:var(--text);line-height:1.4}
+.states .step .in{margin-top:auto;padding-top:6px;border-top:1px dashed var(--line);font-size:11px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.states .step.final{border-color:var(--str)}
+.note{border-left:3px solid var(--warn);background:var(--inset);padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;color:var(--text)}
+.note b{color:var(--warn)}
+
+.block{display:flex;flex-direction:column;gap:18px;padding:22px}
+.block-head{display:flex;flex-direction:column;gap:6px}
+h2{margin:0;font-family:var(--sans);font-size:26px;font-weight:700;color:var(--accent)}
+h3{margin:0;font-family:var(--sans);font-size:17px;color:var(--text)}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--text);background:var(--inset)}
+.fact b{color:var(--accent)}
+
+.body{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));align-items:start}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+
+/* "Captura" de código */
+.shot{box-shadow:0 0 16px rgba(41,198,242,.10);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--code-bg);min-width:0}
+.shot-bar{display:flex;align-items:center;gap:8px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--inset)}
+.dot{flex:none;width:11px;height:11px;border-radius:50%}
+.dot:nth-child(1){background:#29C6F2}.dot:nth-child(2){background:#1FA79B}.dot:nth-child(3){background:#1B4A66}
+.shot-bar .file{margin-left:8px;font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+pre{margin:0;padding:14px 16px;overflow-x:auto;font-size:12.5px;line-height:1.6;color:var(--text);tab-size:4}
+.hljs-keyword,.hljs-built_in,.hljs-literal{color:var(--kw)}
+.hljs-string{color:var(--str)}
+.hljs-comment,.hljs-meta{color:var(--com);font-style:italic}
+.hljs-number{color:var(--num)}
+.hljs-title,.hljs-title.function_,.hljs-title.class_{color:var(--fn);font-weight:700}
+
+/* Tabla de E/S dentro de una captura */
+.io{width:100%;border-collapse:collapse;font-size:12.5px}
+.io th,.io td{padding:7px 12px;border-bottom:1px solid var(--track);text-align:left;vertical-align:top}
+.io th{color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.io td:first-child{color:var(--fn);font-weight:700;white-space:nowrap}
+.io tr.extra td{color:var(--warn)}
+.io tr.extra td:first-child{color:var(--warn)}
+.scroll{overflow-x:auto}
+
+figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+figure a.img{display:block;background:#fff;border-radius:8px;padding:6px;border:1px solid var(--line)}
+figure img{display:block;width:100%;height:auto;border-radius:4px}
+figure.narrow{max-width:360px}
+figure video{display:block;width:100%;height:auto;max-height:min(70vh,560px);object-fit:contain;border-radius:8px;border:1px solid var(--line);background:#000}
+figcaption{font-size:12px;color:var(--muted);line-height:1.5}
+figcaption code{color:var(--text)}
+
+footer{display:flex;flex-wrap:wrap;gap:12px 24px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="hero-text">
+    <p class="label" style="margin:0">Capacitación · Ice Electronics · agosto 2026 · automatización industrial</p>
+    <h1>Celda Dobot E6 y PLC S7-1500</h1>
+    <p class="small" style="margin:0;font-size:15px">Una pieza entra a la banda y sale retirada por el robot, con cada ejecución registrada: <b>red</b> → <b>banda con máquina de estados en el PLC</b> → <b>brazo movido con ROS 2</b> → <b>retiro de la pieza</b> → <b>datos para mantenimiento</b>. Abajo, cada bloque con su configuración, su programa y la evidencia de que funcionó.</p>
+    <nav class="links" aria-label="Accesos">
+      <a href="https://github.com/lcmj2803/ros2-dobot">Repositorio en GitHub</a>
+      <a href="https://github.com/lcmj2803/ros2-dobot/tree/main/mant_ros2/resumen">mant_ros2/</a>
+      <a href="https://github.com/lcmj2803/ros2-dobot/tree/main/vids_app">vids_app/</a>
+      <a href="https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4">Driver oficial DOBOT_6Axis_ROS2_V4</a>
+    </nav>
+  </div>
+  <figure class="hero-art">
+    <img src="figs/portada.webp" width="651" height="747" alt="Ilustración de la estación: PLC Siemens S7-1500, banda Festo con una pieza roja y el brazo Dobot Magician E6">
+    <figcaption>Ilustración de la estación. En la celda real, el efector era una ventosa, no una pinza (ver bloque 4).</figcaption>
+  </figure>
+</header>
+
+<section class="card" aria-label="Secuencia del sistema" style="display:flex;flex-direction:column;gap:12px">
+  <span class="label">La secuencia completa</span>
+  <div class="chain">
+    <a href="#b1"><span class="label">Bloque 1</span><b>Red y conexión</b></a><span class="arrow">→</span>
+    <a href="#b2"><span class="label">Bloque 2</span><b>Banda con PLC</b></a><span class="arrow">→</span>
+    <a href="#b3"><span class="label">Bloque 3</span><b>Dobot con ROS 2</b></a><span class="arrow">→</span>
+    <a href="#b4"><span class="label">Bloque 4</span><b>Retiro de la pieza</b></a><span class="arrow">→</span>
+    <a href="#b5"><span class="label">Bloque 5</span><b>Datos para mantenimiento</b></a>
+  </div>
+  <p class="note" style="margin:0"><b>Alcance:</b> el PLC y el Dobot no intercambian señales. La banda termina su ciclo y el robot se lanza por separado desde ROS 2. La coordinación entre los dos fue manual.</p>
+</section>
+
+<!-- ============================ BLOQUE 1 ============================ -->
+<section class="card block" id="b1" aria-labelledby="h-b1">
+  <div class="block-head">
+    <span class="label">Bloque 1 · Ethernet · <code>dobot_bringup_v4/src/command.cpp</code></span>
+    <h2 id="h-b1">Red y conexión</h2>
+    <p class="small" style="margin:0">Una sola PC habla con dos equipos por Ethernet. Con el PLC, a través de TIA Portal. Con el Dobot, por LAN 2 del controlador, poniendo la PC en la misma subred que el robot. El driver de ROS 2 no se comunica con el brazo de forma abstracta: es <b>cliente</b> de dos servidores TCP que corren en el controlador del Dobot.</p>
+  </div>
+  <div class="facts">
+    <span class="fact">PLC <b>192.168.0.1</b> · ping 4/4, 0 % de pérdida</span>
+    <span class="fact">Dobot <b>192.168.200.1</b> (LAN 2)</span>
+    <span class="fact">PC <b>192.168.200.10/24</b>, IP manual</span>
+    <span class="fact">TCP <b>29999</b> comandos · <b>30004</b> realimentación</span>
+    <span class="fact">Ubuntu 22.04 · ROS 2 Humble</span>
+  </div>
+  <div class="body">
+    <div class="col">
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">dobot_bringup_v4/src/command.cpp · constructor</span></div>
+<pre><code class="language-cpp">CRCommanderRos2::CRCommanderRos2(const std::string &amp;ip)
+    : current_joint_{}, tool_vector_{}, is_running_(false)
+{
+    is_running_ = false;
+    real_time_data_ = std::make_shared&lt;RealTimeData&gt;();
+    real_time_tcp_ = std::make_shared&lt;TcpClient&gt;(ip, 30004);
+    dash_board_tcp_ = std::make_shared&lt;TcpClient&gt;(ip, 29999);
+}</code></pre>
+      </div>
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">terminal · diagnóstico de red</span></div>
+<pre><code class="language-bash">ping 192.168.200.1          # ¿responde el controlador del Dobot?
+ip -br addr                 # interfaces activas y sus IP
+ip route get 192.168.200.1  # ¿por qué interfaz sale la PC hacia el robot?</code></pre>
+      </div>
+      <figure>
+        <a class="img" href="figs/red/04_dobotstudio_tcp.webp"><img src="figs/red/04_dobotstudio_tcp.webp" alt="DobotStudio Pro conectado al Magician E6 en 192.168.200.1, con el aviso de que en modo manual no se puede pasar a modo TCP" loading="lazy"></a>
+        <figcaption>DobotStudio Pro (en una VM con Windows) reconoce el Magician E6 en 192.168.200.1. El aviso de arriba es la lección: en modo manual, el controlador no deja pasar a modo TCP, que es el que necesita el driver de ROS 2.</figcaption>
+      </figure>
+    </div>
+    <div class="col">
+      <figure>
+        <a class="img" href="figs/red/01_ping_plc.webp"><img src="figs/red/01_ping_plc.webp" alt="Ping a 192.168.0.1 con 4 paquetes enviados y 4 recibidos" loading="lazy"></a>
+        <figcaption>Ping al PLC S7-1500: 4 enviados, 4 recibidos.</figcaption>
+      </figure>
+      <figure>
+        <a class="img" href="figs/red/02_ipv4_manual.webp"><img src="figs/red/02_ipv4_manual.webp" alt="Configuración IPv4 manual con dirección 192.168.200.10 y máscara 255.255.255.0" loading="lazy"></a>
+        <figcaption>IP manual en Ubuntu: 192.168.200.10/24. Queda en la misma subred que el robot (192.168.200.1).</figcaption>
+      </figure>
+      <figure>
+        <a class="img" href="figs/red/03_ip_br_addr.webp"><img src="figs/red/03_ip_br_addr.webp" alt="Salida de ip -br addr con la interfaz cableada en 192.168.200.10/24" loading="lazy"></a>
+        <figcaption><code>ip -br addr</code>: la interfaz cableada aparece UP con 192.168.200.10/24.</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="metadata" src="vids_app/conexion_plc.mp4"></video>
+        <figcaption>Video · conexión de TIA Portal con el PLC. <code>vids_app/conexion_plc.mp4</code></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BLOQUE 2 ============================ -->
+<section class="card block" id="b2" aria-labelledby="h-b2">
+  <div class="block-head">
+    <span class="label">Bloque 2 · TIA Portal · <code>Banda [FB1]</code> en LAD, llamado desde <code>Main [OB1]</code></span>
+    <h2 id="h-b2">Banda con máquina de estados en el PLC</h2>
+    <p class="small" style="margin:0">El Skills Conveyor de Festo entrega sus sensores y botones como entradas digitales de 24 V, y recibe avance y reversa como salidas hacia su controlador de motor. El FB guarda en <code>Estado</code> la etapa del proceso y solo cambia de etapa cuando se cumple una condición: un sensor o un temporizador.</p>
+  </div>
+  <div class="facts">
+    <span class="fact"><b>7</b> estados (0 a 60)</span>
+    <span class="fact"><b>6</b> entradas · <b>3</b> salidas</span>
+    <span class="fact">TON <b>1 s</b> × 2 · TP <b>500 ms</b></span>
+    <span class="fact">paro <b>NC</b>: FALSE = pulsado</span>
+  </div>
+
+  <div class="card" style="background:var(--inset);display:flex;flex-direction:column;gap:12px">
+    <span class="label">La secuencia de la banda, tal como está en el programa · el estado avanza de izquierda a derecha</span>
+    <ol class="states">
+      <li class="step"><span class="label">Estado 0</span><b>Reposo</b><span class="out">todo apagado</span><span class="in">al encender, o con paro / Reset</span></li>
+      <li class="step"><span class="label">Estado 10</span><b>Avance</b><span class="out">Avance + pulso de dispensador de 500 ms</span><span class="in">entra con Start</span></li>
+      <li class="step"><span class="label">Estado 20</span><b>Reversa</b><span class="out">Reversa hasta BG1</span><span class="in">entra con Pieza_Presente</span></li>
+      <li class="step"><span class="label">Estado 30</span><b>Pausa</b><span class="out">motor parado, TON de 1 s</span><span class="in">entra con BG1</span></li>
+      <li class="step"><span class="label">Estado 40</span><b>Reversa para caída</b><span class="out">Reversa, TON de 1 s</span><span class="in">entra con T_Pausa_BG1.Q</span></li>
+      <li class="step"><span class="label">Estado 50</span><b>Avance</b><span class="out">Avance + pulso de dispensador de 500 ms</span><span class="in">entra con T_Reversa_Caida.Q</span></li>
+      <li class="step final"><span class="label">Estado 60</span><b>Fin de ciclo</b><span class="out">Fin_Ciclo</span><span class="in">entra con BG2</span></li>
+    </ol>
+    <p class="small" style="margin:0">Desde cualquier estado: si se pulsa el paro (Stop_NC = FALSE) o Reset, el estado vuelve a 0. Todas las salidas se apagan mientras el paro está pulsado.</p>
+  </div>
+
+  <div class="body">
+    <div class="col">
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">FB1 Banda · patrón de los Networks (lectura del LAD)</span></div>
+<pre><code class="language-plaintext">Network 1   Estado_Siguiente := Estado          // por defecto, no cambia
+Network 2   Estado = 0  y Start            →  Estado_Siguiente := 10
+Network 3   Estado = 10 y Pieza_Presente   →  Estado_Siguiente := 20
+Network 4   Estado = 20 y BG1              →  Estado_Siguiente := 30
+Network 6   Estado = 30 y T_Pausa_BG1.Q    →  Estado_Siguiente := 40
+Network 8   Estado = 40 y T_Reversa_Caida.Q →  Estado_Siguiente := 50
+Network 9   Estado = 50 y BG2              →  Estado_Siguiente := 60
+Network 10  Reset  o  paro pulsado         →  Estado_Siguiente := 0
+Network 11  Estado := Estado_Siguiente          // una vez por scan
+Network 12  Avance      ← Estado = 10 o 50
+Network 13  Reversa     ← Estado = 20 o 40
+Network 14  Dispensador ← TP 500 ms al entrar a 10 o 50
+Network 15  Fin_Ciclo   ← Estado = 60</code></pre>
+      </div>
+      <p class="small" style="margin:0">Transcripción a texto del LAD exportado de TIA Portal. En el export no se ve si un contacto está negado. Que Reset y el paro actúen como contactos negados en las salidas se deduce de la lógica, porque con contactos normales las salidas solo encenderían con el botón pulsado.</p>
+    </div>
+    <div class="col">
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">Tabla de tags del PLC ↔ canales del Skills Conveyor</span></div>
+        <div class="scroll">
+        <table class="io">
+          <thead><tr><th>Tag</th><th>Dirección</th><th>Canal</th><th>Qué es (manual Festo)</th></tr></thead>
+          <tbody>
+            <tr><td>BG1</td><td>%I10.0</td><td>DI0</td><td>sensor difuso, pieza al inicio</td></tr>
+            <tr><td>BG2</td><td>%I10.1</td><td>DI1</td><td>sensor de barrera, pieza al final</td></tr>
+            <tr><td>Start</td><td>%I10.2</td><td>DI2</td><td>botón de inicio</td></tr>
+            <tr><td>STOP_NC</td><td>%I10.3</td><td>DI3</td><td>botón de paro, normalmente cerrado</td></tr>
+            <tr><td>Reset</td><td>%I10.5</td><td>DI5</td><td>botón de reset</td></tr>
+            <tr class="extra"><td>Pieza_Presente</td><td>%I10.6</td><td>DI6</td><td>libre en el módulo: sensor superior agregado</td></tr>
+            <tr><td>Avance</td><td>%Q4.0</td><td>DQ0</td><td>banda hacia adelante (controlador SFC-DC)</td></tr>
+            <tr><td>Reversa</td><td>%Q4.1</td><td>DQ1</td><td>banda en reversa (controlador SFC-DC)</td></tr>
+            <tr class="extra"><td>Dispensador</td><td>%Q4.7</td><td>DQ7</td><td>libre en el módulo: dispensadora agregada</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+      <p class="small" style="margin:0">El paro es normalmente cerrado: si se corta el cable, el PLC lo lee igual que un paro pulsado y la banda se detiene. Los canales en amarillo están marcados como «Not assigned» en el manual del Skills Conveyor. El sensor superior y la dispensadora se conectaron ahí.</p>
+      <figure>
+        <video controls preload="metadata" src="vids_app/banda%20funcional.mp4"></video>
+        <figcaption>Video · la banda recorre el ciclo completo. <code>vids_app/banda funcional.mp4</code></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="body">
+    <figure>
+      <a class="img" href="figs/banda/02_tia_portal.webp"><img src="figs/banda/02_tia_portal.webp" alt="Proyecto de TIA Portal con la configuración del PLC" loading="lazy"></a>
+      <figcaption>TIA Portal: configuración del hardware del PLC.</figcaption>
+    </figure>
+    <figure class="narrow">
+      <a class="img" href="figs/banda/01_tablero.webp"><img src="figs/banda/01_tablero.webp" alt="Tablero Festo con bornes de seguridad y el botón de paro de emergencia, conectado al PLC" loading="lazy"></a>
+      <figcaption>El tablero Festo, que hace de puente entre el PLC y el Skills Conveyor. Abajo se ve el paro de emergencia.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================ BLOQUE 3 ============================ -->
+<section class="card block" id="b3" aria-labelledby="h-b3">
+  <div class="block-head">
+    <span class="label">Bloque 3 · <code>src/DOBOT_6Axis_ROS2_V4</code> · <code>dobot_bringup_v4</code> · <code>dobot_rviz</code></span>
+    <h2 id="h-b3">Dobot Magician E6 con ROS 2</h2>
+    <p class="small" style="margin:0">Se compila el driver oficial V4 en un workspace de colcon y se lanza el bringup. El nodo se conecta a los puertos 29999 y 30004 del controlador. Con eso, RViz muestra la misma pose que el brazo físico y el robot acepta comandos.</p>
+  </div>
+  <div class="facts">
+    <span class="fact">driver <b>DOBOT_6Axis_ROS2_V4</b> · rama <code>feature/v4-optimization</code></span>
+    <span class="fact"><code>/joint_states_robot</code> a <b>10 Hz</b>, con datos del puerto 30004</span>
+    <span class="fact">MoveIt · Gazebo · RViz</span>
+  </div>
+  <div class="body">
+    <div class="col">
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">terminal · workspace, dependencias y compilación</span></div>
+<pre><code class="language-bash"># Crear el workspace
+mkdir -p ~/dobot_ws/src
+cd ~/dobot_ws/src
+git clone -b feature/v4-optimization https://github.com/Dobot-Arm/DOBOT_6Axis_ROS2_V4.git
+cd ~/dobot_ws
+
+# Instalar dependencias
+sudo apt update &amp;&amp; sudo apt install -y \
+  ros-humble-moveit \
+  ros-humble-gazebo-* \
+  ros-humble-joint-state-publisher \
+  ros-humble-robot-state-publisher
+
+# Compilar
+colcon build
+source install/setup.bash</code></pre>
+      </div>
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">terminal · conectar y visualizar</span></div>
+<pre><code class="language-bash">ros2 launch dobot_bringup_v4 dobot_bringup_ros2.launch.py           # driver: cliente TCP del robot
+ros2 launch dobot_rviz dobot_rviz.launch.py live_hardware:=true     # RViz con el robot real</code></pre>
+      </div>
+      <figure>
+        <a class="img" href="figs/dobot/01_arquitectura.webp"><img src="figs/dobot/01_arquitectura.webp" alt="Arquitectura en capas: aplicación ROS 2, rcl, rmw, DDS y sistema operativo, al lado de TIA Portal y el PLC" loading="lazy"></a>
+        <figcaption>Las dos pilas del proyecto: ROS 2 por capas (aplicación → rclcpp/rclpy → rmw → DDS → Linux) y TIA Portal → PLC.</figcaption>
+      </figure>
+    </div>
+    <div class="col">
+      <figure>
+        <a class="img" href="figs/dobot/02_rviz.webp"><img src="figs/dobot/02_rviz.webp" alt="RViz mostrando el modelo del Magician E6" loading="lazy"></a>
+        <figcaption>RViz con <code>live_hardware:=true</code>: el modelo copia la pose del brazo físico.</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="metadata" src="vids_app/demo_robot_moviendose.mp4"></video>
+        <figcaption>Video · el Magician E6 se mueve desde ROS 2. <code>vids_app/demo_robot_moviendose.mp4</code></figcaption>
+      </figure>
+      <figure>
+        <video controls preload="metadata" src="vids_app/demo_robot_moviendose_2.mp4"></video>
+        <figcaption>Video · segunda prueba de movimiento. <code>vids_app/demo_robot_moviendose_2.mp4</code></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BLOQUE 4 ============================ -->
+<section class="card block" id="b4" aria-labelledby="h-b4">
+  <div class="block-head">
+    <span class="label">Bloque 4 · la celda completa</span>
+    <h2 id="h-b4">El robot retira la pieza de la banda</h2>
+    <p class="small" style="margin:0">La banda deja la pieza al final de su ciclo y el Dobot la retira. Es la prueba de que los bloques 1 a 3 funcionan juntos. Como el PLC no avisa al robot, el momento de lanzar el movimiento se decidió a mano.</p>
+  </div>
+  <div class="facts">
+    <span class="fact">coordinación <b>manual</b>, sin señal PLC ↔ robot</span>
+    <span class="fact">efector: <b>ventosa</b></span>
+    <span class="fact">la ventosa no sujetaba bien la pieza de plástico</span>
+  </div>
+  <div class="body">
+    <figure>
+      <video controls preload="metadata" src="vids_app/vid_app_final.mp4"></video>
+      <figcaption>Video · aplicación final: el Dobot saca la pieza roja de la banda. <code>vids_app/vid_app_final.mp4</code></figcaption>
+    </figure>
+    <div class="col">
+      <figure class="narrow">
+        <a class="img" href="figs/celda/01_celda.webp"><img src="figs/celda/01_celda.webp" alt="El Dobot Magician E6 junto al tablero y la banda" loading="lazy"></a>
+        <figcaption>El brazo junto al tablero y la banda.</figcaption>
+      </figure>
+      <p class="note" style="margin:0"><b>Mejoras identificadas:</b> cambiar la ventosa por una pinza, que no dependa de que la pieza selle contra ella, y cerrar el lazo entre el PLC y el robot: que «Fin_Ciclo» dispare el movimiento del Dobot en lugar de una persona.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BLOQUE 5 ============================ -->
+<section class="card block" id="b5" aria-labelledby="h-b5">
+  <div class="block-head">
+    <span class="label">Bloque 5 · <code>mant_ros2/resumen/base_mant.ipynb</code> · Ignition Gateway</span>
+    <h2 id="h-b5">Datos para mantenimiento</h2>
+    <p class="small" style="margin:0">Primera etapa: todavía no se predicen fallas, se arma la fuente de datos. Para el Dobot, cada sesión de ROS 2 deja registros en <code>~/.ros/log</code>. Se resumieron en un CSV, una fila por sesión, y se analizaron con pandas. Para el PLC, Ignition se conecta al S7-1500 y deja listas sus variables para supervisión, alarmas e históricos.</p>
+  </div>
+  <div class="facts">
+    <span class="fact"><b>37</b> sesiones (3 y 4 de agosto)</span>
+    <span class="fact"><b>107</b> warnings · <b>204</b> errors · <b>0</b> fatals</span>
+    <span class="fact">Ignition 8.3.7 · driver S7-1500 · <b>CONNECTED</b></span>
+  </div>
+  <div class="body">
+    <div class="col">
+      <div class="shot">
+        <div class="shot-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="file">mant_ros2/resumen/base_mant.ipynb</span></div>
+<pre><code class="language-python">import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv("sesiones_ice_2026_ag.csv")
+
+df["eventos_problematicos"] = (
+    df["warnings"]
+    + df["errors"]
+    + df["fatals"]
+    + df["desconexiones"]
+)
+
+resumen = df[
+    ["warnings", "errors", "fatals", "desconexiones"]
+].sum()
+
+resumen.plot(kind="bar", figsize=(8,4))
+plt.title("Eventos registrados en ROS 2")</code></pre>
+      </div>
+      <figure>
+        <a class="img" href="figs/mant/03_flujo.webp"><img src="figs/mant/03_flujo.webp" alt="Flujo de datos: ~/.ros/log, extracción de eventos, CSV, DataFrame de pandas y análisis" loading="lazy"></a>
+        <figcaption>Flujo de datos: <code>~/.ros/log</code> → extracción de eventos → CSV → DataFrame → análisis.</figcaption>
+      </figure>
+    </div>
+    <div class="col">
+      <figure>
+        <a class="img" href="figs/mant/02_eventos.webp"><img src="figs/mant/02_eventos.webp" alt="Gráfica de barras de warnings, errors, fatals y desconexiones" loading="lazy"></a>
+        <figcaption>Eventos por tipo en las 37 sesiones.</figcaption>
+      </figure>
+      <figure>
+        <a class="img" href="figs/mant/04_ignition_disconnected.webp"><img src="figs/mant/04_ignition_disconnected.webp" alt="Ignition con la conexión PLC_1500 en DISCONNECTED" loading="lazy"></a>
+        <figcaption>Ignition con <code>PLC_1500</code> configurado pero en DISCONNECTED: el PLC no estaba en la red en ese momento.</figcaption>
+      </figure>
+      <figure>
+        <a class="img" href="figs/mant/05_ignition_connected.webp"><img src="figs/mant/05_ignition_connected.webp" alt="Ignition con la conexión PLC_1500 en CONNECTED" loading="lazy"></a>
+        <figcaption>Con el PLC en la red, <code>PLC_1500</code> pasa a CONNECTED. Ignition ya puede leer sus variables.</figcaption>
+      </figure>
+      <p class="note" style="margin:0"><b>Límites de esta base:</b> el CSV cubre 2 de los 6 días de trabajo en Ice Electronics (3 y 4 de agosto). La columna <code>conexiones_exitosas</code> marca 0 aunque el robot sí se conectó, así que el patrón que cuenta conexiones en los logs hay que revisarlo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Fuentes: informe final de la capacitación, programa exportado de TIA Portal y el código de este repositorio.</span>
+  <span>Figuras: clic para verlas en tamaño completo.</span>
+</footer>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>
+try { if (window.hljs) hljs.highlightAll(); } catch (e) { /* sin resaltado: el código queda en texto plano */ }
+</script>
+</body>
+</html>
